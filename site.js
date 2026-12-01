@@ -1,0 +1,7 @@
+(function(){var C=window.TEZ||{};
+document.querySelectorAll('.vid').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label')||'Video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.appendChild(f);b.querySelector('.pp').remove()},{once:true})});
+document.querySelectorAll('form.kit').forEach(function(f){if(C.kitForm){f.action=C.kitForm;var t=document.createElement('input');t.type='hidden';t.name='fields[channel]';t.value=f.dataset.tag;f.appendChild(t)}else{f.hidden=true;var s=f.parentNode.querySelector('.soon');if(s)s.hidden=false}});
+document.querySelectorAll('[data-discord]').forEach(function(a){if(C.discord){a.href=C.discord;a.hidden=false}});
+document.querySelectorAll('[data-socials]').forEach(function(n){var S=C.socials||{};Object.keys(S).forEach(function(k){if(S[k]){var a=document.createElement('a');a.href=S[k];a.rel='noopener';a.textContent=k;n.appendChild(a)}});if(!n.children.length)n.hidden=true});
+document.querySelectorAll('[data-merch]').forEach(function(a){if(C.merch){a.href=C.merch;var s=a.closest('.merch');if(s){s.hidden=false;s.style.display=''}}});
+})();
