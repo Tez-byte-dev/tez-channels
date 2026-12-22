@@ -1,43 +1,132 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TEZ Media HQ: four channels, one standard</title>
-<meta name="description" content="TEZ Media HQ makes well-sourced 3D YouTube channels: Hidden Machinery, After The Bite, Crashwright and TEZ AI Pulse. Every channel, every new video and every post in one place.">
+<title>TEZ Media HQ: shop, channels and new episodes</title>
+<meta name="claude:search" content="Online store and studio portfolio for TEZ Media HQ, home of four YouTube channels. Visitors join a yearly all-access membership, shop tees, hoodies, hats, mugs, prints and ebooks, and watch the latest 3D explainer episodes. Clean white storefront with product photo grids, like a creator merch shop.">
+<meta name="description" content="TEZ Media HQ: tees, hoodies, hats, mugs, prints and ebooks from Hidden Machinery, After The Bite, Crashwright and Machine Meltdowns, the All-Access membership, and every new episode.">
 <link rel="icon" href="assets/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0E1016;color:#EDEFF5;font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh}
-a{color:inherit}.w{max-width:960px;margin:0 auto;padding:36px 18px 48px;display:grid;gap:28px}
-header{display:grid;gap:10px}header img{height:64px;width:auto}header p{margin:0;color:rgba(237,239,245,.75);max-width:620px}
-h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#F5C542;margin:0 0 12px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
-.ch{display:grid;gap:10px;align-content:start;padding:16px;border-radius:18px;background:linear-gradient(160deg,var(--c),#141821 70%);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--a) 45%,transparent)}
-.ch .top{display:flex;gap:12px;align-items:center}.ch img.av{width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 3px var(--a);object-fit:cover}
-.ch b{display:block;font-size:17px;line-height:1.25}.ch small{display:block;font-size:13px;opacity:.8;line-height:1.4}
-.ch .latest{display:grid;gap:8px;font-size:13px;line-height:1.35}.ch .latest a{display:grid;grid-template-columns:96px 1fr;gap:8px;align-items:center;text-decoration:none}
-.ch .latest img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#222}
-.ch .go{font-weight:800;color:var(--a);text-decoration:none;min-height:40px;display:flex;align-items:center}
-.feed{display:grid;gap:10px}.post{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#141821;text-decoration:none}
-.tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#23293a;color:#cfd6e6;white-space:nowrap}
-.post time{font-size:12px;opacity:.6;white-space:nowrap}.post span{font-size:14px;line-height:1.4}
-.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.tile{display:grid;gap:4px;padding:18px;border-radius:18px;background:#141821;box-shadow:inset 0 0 0 1px rgba(245,197,66,.35);text-decoration:none}.tile b{font-size:18px}.tile small{opacity:.75}
-.empty{font-size:14px;opacity:.6;margin:0}[hidden]{display:none!important}
-.soc{display:flex;flex-wrap:wrap;gap:10px}.soc a{min-height:40px;display:flex;align-items:center;padding:0 12px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);text-decoration:none}
-footer{font-size:13px;opacity:.65}a:focus-visible{outline:3px solid #F5C542;outline-offset:3px}
-@media(max-width:520px){.post{grid-template-columns:1fr}.post time{order:-1}}
-</style></head><body><main class="w">
-<header><img src="assets/tezmediahq-logo-ondark.svg" alt="TEZ Media HQ"><p>Four YouTube channels, one standard: real sources, honest AI labels, true stories told in 3D. Every channel, every new video and every post lives here.</p></header>
-
-<section aria-labelledby="h-ch"><h2 id="h-ch">Our channels</h2><div class="grid" id="channels"></div></section>
-
-<section aria-labelledby="h-posts"><h2 id="h-posts">Latest posts everywhere</h2><div class="feed" id="posts"><p class="empty">Posts from YouTube, TikTok, Instagram, Facebook, Threads and X appear here as they go out.</p></div></section>
-
-<section aria-labelledby="h-more"><h2 id="h-more">Shop and community</h2><div class="tiles">
-<a class="tile" data-merch href="#" hidden><b>🛍 Merch shop</b><small>Tees, hoodies, mugs and stickers</small></a>
-<a class="tile" data-discord href="#" hidden><b>💬 Discord</b><small>Talk about the episodes and suggest the next ones</small></a>
-<a class="tile" href="news/"><b>📣 Studio updates</b><small>New episodes, merch drops, what we're testing</small></a>
-<a class="tile" href="https://automationarchitecthq.com/?utm_source=tezmediahq&amp;utm_medium=hub" rel="noopener"><b>⚙️ For businesses</b><small>Want a content system like ours? Automation Architect HQ builds it.</small></a>
+:root{--bg:#fff;--ink:#111;--mut:#5f6368;--line:#e6e4df;--tile:#f3f2ee;--warm:#f4efe4;--acc:#e8452c;--gold:#f5c542}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1280px;margin:0 auto;padding:0 20px}
+.bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:9px 12px}.bar b{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;height:64px}.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:-.02em}.logo img{width:30px;height:30px}
+.sp{flex:1}nav.mn a:hover{text-decoration:underline}
+.ic{display:flex;gap:10px;align-items:center}.pill{border:1px solid var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}.pill.k{background:var(--ink);color:#fff}
+.menu{order:-1;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-content:center;gap:4px;cursor:pointer;padding:0}.menu i{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}.menu[aria-expanded=true] i:nth-child(1){transform:translateY(6px) rotate(45deg)}.menu[aria-expanded=true] i:nth-child(2){opacity:0}.menu[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav.mn{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);flex-direction:column;gap:0;padding:8px 20px 16px;font-size:17px}nav.mn.open{display:flex}nav.mn a{padding:12px 0;border-bottom:1px solid var(--line)}nav.mn a:last-child{border-bottom:0}.hd{position:relative}
+/* hero = enrollment */
+.hero{background:var(--warm)}.hero .w{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.tagr{display:inline-block;background:var(--acc);color:#fff;font-weight:700;font-size:13px;border-radius:4px;padding:4px 10px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.02;letter-spacing:-.03em;margin:14px 0}
+.hero p{font-size:18px;color:#333;max-width:520px;margin:0 0 18px}
+.inc{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px}.inc li{padding-left:28px;position:relative}.inc li:before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--ink);box-shadow:inset 0 0 0 4px var(--warm)}
+.buyrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:15px 26px;border-radius:6px;border:0;font:inherit;font-weight:700;cursor:pointer}.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.price{font-size:15px;color:var(--mut)}.price b{font-size:28px;color:var(--ink)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px}.collage img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#fff}
+.collage img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+/* sections */
+section{padding:56px 0}h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px;flex-wrap:wrap}.sh a{font-weight:700;text-decoration:underline}
+.sub{color:var(--mut);margin:6px 0 0}
+.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.cat{display:block}.cat div{background:var(--tile);border-radius:8px;aspect-ratio:1;overflow:hidden;display:grid;place-items:center}.cat img{width:100%;height:100%;object-fit:cover}.cat b{display:block;margin-top:8px}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pc{display:block;position:relative}.pc .ph{background:var(--tile);border-radius:8px;aspect-ratio:1;overflow:hidden;position:relative}.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.pc:hover .ph img{transform:scale(1.04)}
+.badge{position:absolute;top:10px;left:10px;background:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:4px}.badge.r{background:var(--acc);color:#fff}
+.pc small{display:block;color:var(--mut);font-size:13px;margin-top:10px}.pc b{display:block;font-weight:600;line-height:1.3}.pc .pr{font-weight:700;margin-top:2px}.pc .pr s{color:var(--mut);font-weight:400}
+.dots{display:flex;gap:5px;margin-top:6px}.dots i{width:12px;height:12px;border-radius:50%;border:1px solid #ccc}
+/* portfolio */
+.dark{background:#141414;color:#fff}.dark .sub{color:#b5b5b5}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:26px 0 34px;border-top:1px solid #333;padding-top:22px}.stats b{display:block;font-size:clamp(28px,4vw,44px);letter-spacing:-.02em}.stats span{color:#b5b5b5;font-size:14px}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.vc img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#222}.vc small{display:block;color:var(--c);font-weight:700;font-size:13px;margin-top:10px}.vc b{font-weight:600;line-height:1.3;font-size:15px}
+.chans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.ch{border:1px solid var(--line);border-radius:10px;padding:20px;display:grid;gap:10px;align-content:start}.ch img{width:56px;height:56px;border-radius:50%}.ch b{font-size:18px}.ch p{margin:0;color:var(--mut);font-size:15px}.ch .lk{display:flex;gap:14px;font-weight:700;font-size:14px}.ch .lk a{text-decoration:underline}
+/* shop all */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}.chips button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#grid{margin-top:18px}.count{color:var(--mut);font-size:14px}
+.soon .ph{display:grid;place-items:center}.soon .ph img{width:42%;height:auto;border-radius:50%;object-fit:contain}
+/* membership detail + business */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box{background:var(--tile);border-radius:10px;padding:30px}.box h3{font-size:24px;margin:0 0 8px;letter-spacing:-.01em}.box p{color:#444;margin:0 0 16px}
+.serv{display:grid;gap:10px;margin:0 0 18px;padding:0;list-style:none}.serv li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #ddd;padding-bottom:8px}.serv span{color:var(--mut);white-space:nowrap}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.trust b{display:block}.trust span{color:var(--mut);font-size:14px}
+.news{background:var(--warm);border-radius:10px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.news form{display:flex;gap:8px}.news input{flex:1;font:inherit;font-size:16px;padding:14px;border:1px solid #ccc;border-radius:6px}
+footer{background:#141414;color:#cfcfcf;padding:48px 0 30px;font-size:14px}.fcols{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:24px}.fcols b{color:#fff;display:block;margin-bottom:10px}.fcols a{display:block;padding:3px 0}.legal{border-top:1px solid #333;margin-top:30px;padding-top:18px;color:#999;font-size:13px}
+/* colour pass (22 Dec, John: "mix it with colors, not plain white") - flat colour blocks, no gradients */
+:root{--bg:#FBF6EC;--warm:#F9DCC4;--tile:#fff;--line:#E7DCC7;--navy:#1F3A4D}
+header,nav.mn{background:#FBF6EC}.menu{background:#FBF6EC}
+.bar{background:var(--navy)}
+.hero{background:#F9DCC4}.inc li:before{background:#E27628;box-shadow:inset 0 0 0 4px #F9DCC4}.tagr{background:#1F3A4D}
+.hero+section{background:#DCEBF5}.hero+section+section{background:#DCEBF5;padding-bottom:64px}
+.dark{background:#14283A}.vc img{background:#1F3A4D}.stats{border-top-color:#2E4A60}
+#channels{background:#FCEFC7}.ch{background:#fff;border:0;border-top:6px solid var(--c,#E27628);box-shadow:0 2px 0 rgba(31,58,77,.08)}
+#shop{background:#FBF6EC;padding-top:56px!important}.chips button{background:#fff}.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy)}
+#business{background:#DFF0E5;padding-top:56px!important}#business .box{background:#fff}
+#business+section{background:#DFF0E5}
+#newsletter{padding-top:56px!important}.news{background:#F9DCC4}
+.btn{background:var(--navy)}.btn.o{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}.pill.k{background:var(--navy);border-color:var(--navy)}
+footer{background:#10202E}.legal{border-top-color:#2E4A60}
+.badge.r{background:#E27628}
+@media(max-width:960px){
+.hero .w{grid-template-columns:1fr;padding-top:28px}.collage{grid-template-columns:repeat(3,minmax(0,1fr))}.collage img:first-child{grid-row:auto;aspect-ratio:1;height:auto}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.row,.vids,.chans{grid-template-columns:repeat(2,minmax(0,1fr))}.stats,.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.news,.fcols{grid-template-columns:1fr}}
+@media(max-width:520px){.hd .pill:not(.k){display:none}.row.scroll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.row.scroll .pc{flex:0 0 66%;scroll-snap-align:start}.news form{flex-direction:column}section{padding:40px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="bar">Join the <b>All-Access seat</b> for $39.99 a year: every ebook free · Worldwide shipping on all merch</div>
+<header><div class="w hd">
+ <a class="logo" href="#top"><img src="assets/tezmediahq-mark.svg" alt="">TEZ Media HQ</a>
+ <nav class="mn" id="mn"><a href="#shop" data-go="all">Shop all</a><a href="#shop" data-go="Apparel">Clothing</a><a href="#shop" data-go="Accessories">Mugs &amp; hats</a><a href="#shop" data-go="Prints">Prints</a><a href="#shop" data-go="Ebooks">Ebooks</a><a href="#work">Our work</a><a href="#business">For business</a><a href="#enroll">Enroll: All-Access $39.99/yr</a><a href="#channels">The channels</a></nav>
+<span class="sp"></span>
+ <div class="ic"><a class="pill" href="#work">Watch</a><a class="pill k" href="#enroll">Enroll</a></div><button class="menu" id="mb" aria-expanded="false" aria-controls="mn" aria-label="Open menu"><i></i><i></i><i></i></button></div>
+</div></header>
+<main id="top">
+<section class="hero" id="enroll" style="padding:0"><div class="w">
+ <div><span class="tagr">New · All-Access membership</span>
+ <h1>One seat. Four channels. Everything we make.</h1>
+ <p>Learn how machines work, what food does inside you, why money crashes and how to put AI to work. One yearly seat opens all of it.</p>
+ <ul class="inc"><li>Every ebook from all four channels, free</li><li>Members' course library, built from our ebooks</li><li>New episodes early, plus 3D breakdowns and wallpapers</li><li>Your name in the credits and a vote on next topics</li></ul>
+ <div class="buyrow"><a class="btn" href="#newsletter" id="enrollbtn">Enroll for $39.99 a year</a><span class="price">That's about <b>$3.33</b> a month</span></div>
+ <p style="font-size:13px;color:var(--mut);margin-top:12px">Enrollment opens soon. Join the list to get your seat first. Educational content only, not medical or financial advice.</p></div>
+ <div class="collage" id="collage"></div>
 </div></section>
 
-<nav class="soc" aria-label="Follow TEZ" data-socials></nav>
-<footer>© 2026 TEZ Media HQ · AI narrator voices and AI tools are disclosed on every video and post. <span id="upd"></span></footer>
-</main><script src="config.js"></script><script src="site.js"></script><script src="hub.js"></script></body></html>
+<section><div class="w"><div class="sh"><div><h2>Shop by category</h2></div><a href="#shop" data-go="all">Shop all</a></div><div class="cats" id="cats"></div></div></section>
+
+<section style="padding-top:0"><div class="w"><div class="sh"><div><h2>New designs</h2><p class="sub">Fresh from the channels. Arriving in the shop soon.</p></div></div><div class="row scroll" id="drops"></div></div></section>
+
+<section class="dark" id="work"><div class="w">
+ <div class="sh"><div><h2>Our work</h2><p class="sub">TEZ Media HQ is a small studio making true stories in 3D. Researched from real sources and built frame by frame.</p></div><a href="#channels">Meet the channels</a></div>
+ <div class="stats"><div><b>4</b><span>YouTube channels</span></div><div><b id="epc">18</b><span>latest episodes and Shorts</span></div><div><b>3D</b><span>made in-house</span></div><div><b>100%</b><span>sourced and fact-checked</span></div></div>
+ <div class="vids" id="vids"></div>
+</div></section>
+
+<section id="channels"><div class="w"><div class="sh"><div><h2>The channels</h2><p class="sub">Every product comes from one of our shows.</p></div></div><div class="chans" id="chans"></div></div></section>
+
+<section id="shop" style="padding-top:0"><div class="w">
+ <div class="sh"><div><h2>Shop all</h2><p class="count" id="count"></p></div></div>
+ <div class="chips" id="chty" aria-label="Filter by type"></div><div class="chips" id="chch" aria-label="Filter by channel"></div>
+ <div class="row" id="grid"></div>
+</div></section>
+
+<section id="business" style="padding-top:0"><div class="w"><div class="two">
+ <div class="box"><h3>For business: 3D explainers</h3><p>The studio behind these channels makes 3D explainer videos for companies, schools and brands.</p>
+ <ul class="serv"><li>3D explainer animation<span>from $1,500 a month</span></li><li>Footage licence for schools<span>from $99 a year</span></li><li>Faceless channel check-up<span>from $99</span></li></ul><a class="btn" href="https://automationarchitecthq.com/?utm_source=tezmediahq&amp;utm_medium=hub" rel="noopener">Ask for a quote</a></div>
+ <div class="box"><h3>For business: AI automation</h3><p>Our sister studio Automation Architect HQ sets up AI helpers for small businesses, tested the way we test them on Hire the Machine.</p>
+ <ul class="serv"><li>Fixed-price automation audit<span>$149 to $299</span></li><li>Done-for-you setup<span>price on request</span></li><li>Small-business automation pack<span>$39</span></li></ul><a class="btn o" href="https://automationarchitecthq.com/?utm_source=tezmediahq&amp;utm_medium=hub" rel="noopener">Book an audit</a></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="w"><div class="trust"><div><b>Secure checkout</b><span>Payments by Fourthwall</span></div><div><b>Ships worldwide</b><span>Printed to order</span></div><div><b>Real sources</b><span>Every episode researched</span></div><div><b>Honest AI label</b><span>AI tools always disclosed</span></div></div></div></section>
+
+<section id="newsletter" style="padding-top:0"><div class="w"><div class="news">
+ <div><h2>Get your seat first</h2><p class="sub">Join the list for enrollment day, new drops and one email when each episode lands. No spam.</p></div>
+ <div><form class="kit" method="post" data-tag="hub"><input type="email" name="email_address" required placeholder="Your email" aria-label="Email" id="em"><button class="btn" type="submit">Join the list</button></form><p class="soon" hidden>Sign-up opens soon.</p></div>
+</div></div></section>
+</main>
+<footer><div class="w"><div class="fcols">
+ <div><b>TEZ Media HQ</b><p>True stories in 3D from four channels. Shop merch, prints, ebooks and the All-Access seat.</p></div>
+ <div><b>Shop</b><a href="#shop" data-go="Apparel">Clothing</a><a href="#shop" data-go="Accessories">Mugs &amp; hats</a><a href="#shop" data-go="Prints">Prints</a><a href="#shop" data-go="Ebooks">Ebooks</a><a href="#enroll">All-Access seat</a></div>
+ <div><b>Channels</b><a href="https://www.youtube.com/@HiddenMachinery3D" rel="noopener">Hidden Machinery</a><a href="https://www.youtube.com/@AfterTheBiteTV" rel="noopener">After The Bite</a><a href="https://www.youtube.com/channel/UCf2dSAZsUjRLJn9uqyGRXmA" rel="noopener">Crashwright</a><a href="https://www.youtube.com/channel/UCY3WWnKsdK17WzRKSq7UhTg" rel="noopener">Hire the Machine</a></div>
+ <div><b>Help</b><a href="https://shop.tezmediahq.com" rel="noopener">Orders and shipping</a><a href="#business">For business</a><a data-discord href="#" hidden>Discord</a></div>
+</div><p class="legal">© 2026 TEZ Media HQ. Checkout, payments and delivery by Fourthwall. Educational content only: not medical or financial advice. We use AI tools in production and label them.</p></div></footer>
+<script src="config.js"></script><script src="site.js"></script><script src="shop.js"></script>
+</body></html>
