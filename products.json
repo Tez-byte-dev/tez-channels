@@ -36,16 +36,6 @@
  ],
  "coming": [
   {
-   "title": "3D wallpaper pack",
-   "channel": "hm",
-   "type": "Digital"
-  },
-  {
-   "title": "2027 machines wall calendar",
-   "channel": "hm",
-   "type": "Prints"
-  },
-  {
    "title": "Grandad's Kitchen Puzzles (large print)",
    "channel": "atb",
    "type": "Books"
@@ -598,6 +588,20 @@
    "kind": "Classroom",
    "price": 19,
    "image": "assets/drops/atb-carehome.jpg"
+  },
+  {
+   "title": "3D Wallpaper Pack (8 designs, 4K + phone)",
+   "channel": "hm",
+   "kind": "Prints",
+   "price": 7,
+   "image": "assets/drops/hm-wallpapers.jpg"
+  },
+  {
+   "title": "Inside the Machine 2027 Wall Calendar",
+   "channel": "hm",
+   "kind": "Prints",
+   "price": 27,
+   "image": "assets/drops/hm-calendar.jpg"
   }
  ]
 }
