@@ -66,29 +66,9 @@
    "type": "Services"
   },
   {
-   "title": "Hidden Machinery blueprint sneakers",
-   "channel": "hm",
-   "type": "Apparel"
-  },
-  {
-   "title": "Crashwright ledger sneakers",
-   "channel": "crash",
-   "type": "Apparel"
-  },
-  {
    "title": "The Great Frauds (paperback)",
    "channel": "crash",
    "type": "Books"
-  },
-  {
-   "title": "Machine Meltdowns chat-bubble sneakers",
-   "channel": "ai",
-   "type": "Apparel"
-  },
-  {
-   "title": "Grandad gingham sneakers",
-   "channel": "atb",
-   "type": "Apparel"
   }
  ],
  "drops": [
@@ -97,7 +77,8 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/mm-tee-1.jpg"
+   "image": "assets/drops/mm-tee-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-talk-to-a-human-tee"
   },
   {
    "title": "Inside a Nuclear Power Plant Poster (Cutaway)",
@@ -111,21 +92,24 @@
    "channel": "crash",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/crash-pt-tee-1.jpg"
+   "image": "assets/drops/crash-pt-tee-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/crashwright-black-tuesday-halftone-tee"
   },
   {
    "title": "Crashwright Seal Tee",
    "channel": "crash",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/crash-tee.jpg"
+   "image": "assets/drops/crash-tee.jpg",
+   "link": "https://shop.tezmediahq.com/products/crashwright-seal-tee"
   },
   {
    "title": "Grandad's Kitchen Vintage Tee",
    "channel": "atb",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/atb-pt-tee-1.jpg"
+   "image": "assets/drops/atb-pt-tee-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-grandads-kitchen-vintage-tee"
   },
   {
    "title": "Journey of a Bite Kitchen Poster",
@@ -139,7 +123,8 @@
    "channel": "ai",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/mm-hoodie-1.jpg"
+   "image": "assets/drops/mm-hoodie-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-back-logo-hoodie"
   },
   {
    "title": "Inside a Nuclear Power Plant Poster (X-ray)",
@@ -153,7 +138,8 @@
    "channel": "crash",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/crash-pt-hoodie-1.jpg"
+   "image": "assets/drops/crash-pt-hoodie-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/crashwright-halftone-seal-hoodie"
   },
   {
    "title": "Crashwright Hoodie",
@@ -167,7 +153,8 @@
    "channel": "atb",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/atb-pt-hoodie-1.jpg"
+   "image": "assets/drops/atb-pt-hoodie-1.jpg",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-halftone-grandad-hoodie"
   },
   {
    "title": "Grandad Kitchen Mug",
@@ -195,7 +182,8 @@
    "channel": "crash",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/crash-pt-mug-2.jpg"
+   "image": "assets/drops/crash-pt-mug-2.jpg",
+   "link": "https://shop.tezmediahq.com/products/crashwright-1929-ticker-board-mug"
   },
   {
    "title": "Crashwright Ledger Mug",
@@ -265,7 +253,8 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/mm-tee-2.jpg"
+   "image": "assets/drops/mm-tee-2.jpg",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-minimal-tee"
   },
   {
    "title": "Anatomy of a Bubble Print",
@@ -307,7 +296,8 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 32,
-   "image": "assets/drops/mm-tee-3.jpg"
+   "image": "assets/drops/mm-tee-3.jpg",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-human-stripes-tee"
   },
   {
    "title": "Hidden Machinery Gear Cap",
@@ -419,7 +409,8 @@
    "channel": "ai",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/mm-mug-3.jpg"
+   "image": "assets/drops/mm-mug-3.jpg",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-red-two-tone-mug"
   },
   {
    "title": "Oxblood Two-tone Mug",
@@ -433,7 +424,8 @@
    "channel": "atb",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/atb-pt-mug-3.jpg"
+   "image": "assets/drops/atb-pt-mug-3.jpg",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-navy-two-tone-mug"
   },
   {
    "title": "'HUMAN!!!' Under-brim Cap",
