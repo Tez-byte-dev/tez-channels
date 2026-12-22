@@ -11,14 +11,14 @@ var CH={
 var TYPES=['all','Apparel','Accessories','Prints','Ebooks','Books','Classroom','Services','Coming'];
 var state={ch:'all',type:'all'},DATA={items:[],coming:[],drops:[]},$=function(i){return document.getElementById(i)};
 function el(t,a,txt){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
-function money(n){return '$'+Number(n).toFixed(2).replace('.00','')}
+function money(n){if(!Number(n))return 'Free';return '$'+Number(n).toFixed(2).replace('.00','')}
 function kind(p){var t=p.title.toLowerCase();return p.kind||(/hoodie/.test(t)?'Hoodies':/tee/.test(t)?'Tees':/cap|hat/.test(t)?'Hats':/mug/.test(t)?'Mugs':/poster|print/.test(t)?'Prints':/sticker/.test(t)?'Stickers':p.type)}
 function link(p,m){return p.link?p.link+'?utm_source=tezmediahq&utm_medium='+m:'#newsletter'}
 function card(p,m,badge){var c=CH[p.channel]||CH.studio;var a=el('a',{class:'pc',href:link(p,m),rel:'noopener'});
  var f=el('div',{class:'ph'});f.appendChild(el('img',{src:p.image,alt:p.title,loading:'lazy',width:400,height:400}));
  var b=badge||p.badge;if(b)f.appendChild(el('span',{class:'badge'+(badge?' r':'')},b));a.appendChild(f);
  a.appendChild(el('small',null,c.name+' · '+kind(p)));a.appendChild(el('b',null,p.title));
- a.appendChild(el('div',{class:'pr'},p.link?money(p.price):'From '+money(p.price)));return a}
+ a.appendChild(el('div',{class:'pr'},p.link||!Number(p.price)?money(p.price):'From '+money(p.price)));return a}
 function soon(p){var c=CH[p.channel]||CH.studio;var a=el('a',{class:'pc soon',href:'#newsletter'});
  var f=el('div',{class:'ph'});f.appendChild(el('img',{src:c.icon,alt:'',loading:'lazy'}));f.appendChild(el('span',{class:'badge'},'Coming soon'));a.appendChild(f);
  a.appendChild(el('small',null,c.name+' · '+p.type));a.appendChild(el('b',null,p.title));a.appendChild(el('div',{class:'pr'},'Notify me'));return a}
@@ -36,7 +36,7 @@ function chips(){TYPES.forEach(function(t){var b=el('button',{type:'button','dat
 function chans(){Object.keys(CH).filter(function(k){return k!=='studio'}).forEach(function(k){var c=CH[k],d=el('div',{class:'ch',style:'--c:'+c.c});
  d.appendChild(el('img',{src:c.icon,alt:'',width:56,height:56}));d.appendChild(el('b',null,c.name));d.appendChild(el('p',null,c.tag));
  var l=el('div',{class:'lk'}),s=el('a',{href:'#shop'},'Shop');s.onclick=function(){go('all',k)};l.appendChild(s);l.appendChild(el('a',{href:c.url,rel:'noopener'},'Watch on YouTube'));d.appendChild(l);$('chans').appendChild(d)})}
-function cats(){var img={'T-shirts':'crash-tee','Hoodies':'ai-hoodie','Hats':'crash-cap','Mugs':'atb-mug','Prints':'atb-poster','Ebooks':'crash-ebook'};
+function cats(){var img={'T-shirts':'crash-tee','Hoodies':'mm-hoodie-1','Hats':'crash-cap','Mugs':'atb-mug','Prints':'atb-poster','Ebooks':'crash-ebook'};
  [['T-shirts','Apparel'],['Hoodies','Apparel'],['Hats','Accessories'],['Mugs','Accessories'],['Prints','Prints'],['Ebooks','Ebooks']].forEach(function(x){
   var a=el('a',{class:'cat',href:'#shop'}),d=el('div');d.appendChild(el('img',{src:'assets/drops/'+img[x[0]]+'.jpg',alt:'',loading:'lazy'}));a.appendChild(d);a.appendChild(el('b',null,x[0]));a.onclick=function(){go(x[1])};$('cats').appendChild(a)})}
 function videos(feed){var all=[];Object.keys(feed.channels||{}).forEach(function(k){(feed.channels[k]||[]).slice(0,2).forEach(function(v){all.push({k:k,v:v})})});
@@ -46,7 +46,7 @@ function videos(feed){var all=[];Object.keys(feed.channels||{}).forEach(function
   a.appendChild(el('img',{src:x.v.thumb||'https://i.ytimg.com/vi/'+x.v.id+'/mqdefault.jpg',alt:'',loading:'lazy',width:320,height:180}));
   a.appendChild(el('small',null,c.name));a.appendChild(el('b',null,x.v.title));$('vids').appendChild(a)})}
 function start(d){DATA=d;DATA.drops=d.drops||[];
- var col=$('collage'),pics=[];['crash-print','ai-tee','atb-mug'].forEach(function(n){DATA.drops.forEach(function(p){if(p.image.indexOf(n)>-1)pics.push(p)})});
+ var col=$('collage'),pics=[];['crash-print','mm-tee-1','atb-mug'].forEach(function(n){DATA.drops.forEach(function(p){if(p.image.indexOf(n)>-1)pics.push(p)})});
  pics.forEach(function(p){col.appendChild(el('img',{src:p.image,alt:p.title}))});
  DATA.drops.slice(0,8).forEach(function(p){$('drops').appendChild(card(p,'drops','New'))});
  cats();$('count').textContent=(d.items.length+DATA.drops.length)+' products · '+d.coming.length+' coming soon';draw()}
