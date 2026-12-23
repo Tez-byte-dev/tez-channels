@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "title": "TEZ Media HQ Signal Cap (Black)",
@@ -77,6 +77,102 @@
   }
  ],
  "drops": [
+  {
+   "title": "Free story: The Light That Said Closed",
+   "channel": "hm",
+   "kind": "Ebooks",
+   "price": "0",
+   "image": "assets/drops/hm-free-tmi.jpg",
+   "link": "https://payhip.com/b/wG3MO"
+  },
+  {
+   "title": "Short read: When the AC Stops",
+   "channel": "hm",
+   "kind": "Ebooks",
+   "price": "5.99",
+   "image": "assets/drops/hm-short-ac.jpg",
+   "link": "https://payhip.com/b/lQEgu"
+  },
+  {
+   "title": "Free story: Rotten Eggs at 11 PM",
+   "channel": "ai",
+   "kind": "Ebooks",
+   "price": "0",
+   "image": "assets/drops/mm-free-rotten-eggs.jpg",
+   "link": "https://payhip.com/b/X1P9D"
+  },
+  {
+   "title": "The Hook Ladder: AI ad prompts",
+   "channel": "ai",
+   "kind": "Digital",
+   "price": "12",
+   "image": "assets/drops/mm-hook-ladder.jpg",
+   "link": "https://payhip.com/b/ipzQX"
+  },
+  {
+   "title": "Free story: The Genius Who Bought Back In",
+   "channel": "crash",
+   "kind": "Ebooks",
+   "price": "0",
+   "image": "assets/drops/crash-free-newton.jpg",
+   "link": "https://payhip.com/b/pzEj7"
+  },
+  {
+   "title": "Short read: Spot the Scam Before It Spots You",
+   "channel": "crash",
+   "kind": "Ebooks",
+   "price": "5.99",
+   "image": "assets/drops/crash-short-scam.jpg",
+   "link": "https://payhip.com/b/4Hhju"
+  },
+  {
+   "title": "Free story: Grandad and the Morning Toast",
+   "channel": "atb",
+   "kind": "Ebooks",
+   "price": "0",
+   "image": "assets/drops/atb-free-toast.jpg",
+   "link": "https://payhip.com/b/ariTo"
+  },
+  {
+   "title": "Short read: The Bread Basket and Your Blood Sugar",
+   "channel": "atb",
+   "kind": "Ebooks",
+   "price": "5.99",
+   "image": "assets/drops/atb-short-bread.jpg",
+   "link": "https://payhip.com/b/FshPm"
+  },
+  {
+   "title": "Bundle: Hidden Machinery Complete Library",
+   "channel": "hm",
+   "kind": "Bundles",
+   "price": "39",
+   "image": "assets/drops/bundle-hm.jpg",
+   "link": "https://payhip.com/b/ZwgBm"
+  },
+  {
+   "title": "Bundle: Small Business AI Kit (6 items)",
+   "channel": "ai",
+   "kind": "Bundles",
+   "price": "69",
+   "image": "assets/drops/bundle-mm.jpg",
+   "link": "https://payhip.com/b/hY6IC"
+  },
+  {
+   "title": "Bundle: Money History Collection (8 items)",
+   "channel": "crash",
+   "kind": "Bundles",
+   "price": "41",
+   "image": "assets/drops/bundle-cw.jpg",
+   "link": "https://payhip.com/b/g2iSb"
+  },
+  {
+   "title": "Bundle: Large-Print Set (6 items)",
+   "channel": "atb",
+   "kind": "Bundles",
+   "price": "38",
+   "image": "assets/drops/bundle-atb.jpg",
+   "link": "https://payhip.com/b/WVXRP"
+  },
   {
    "title": "Machine Meltdowns 'Talk to a Human' Tee",
    "channel": "ai",

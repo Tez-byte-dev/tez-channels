@@ -8,7 +8,7 @@ var CH={
  ai:{name:'Machine Meltdowns',tag:'True stories of AI going wrong, and why.',icon:'assets/mm-icon.jpg',url:'https://www.youtube.com/channel/UCY3WWnKsdK17WzRKSq7UhTg',c:'#9B8CFF'},
  studio:{name:'TEZ Media HQ',tag:'Studio classics',icon:'assets/favicon.png',url:'#',c:'#F5C542'}
 };
-var TYPES=['all','Apparel','Accessories','Prints','Ebooks','Books','Classroom','Services','Coming'];
+var TYPES=['all','Apparel','Accessories','Prints','Ebooks','Bundles','Books','Classroom','Services','Coming'];
 var state={ch:'all',type:'all'},DATA={items:[],coming:[],drops:[]},$=function(i){return document.getElementById(i)};
 function el(t,a,txt){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
 function money(n){if(!Number(n))return 'Free';return '$'+Number(n).toFixed(2).replace('.00','')}
