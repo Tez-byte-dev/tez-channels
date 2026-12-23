@@ -25,7 +25,7 @@ function soon(p){var c=CH[p.channel]||CH.studio;var a=el('a',{class:'pc soon',hr
 function draw(){var g=$('grid');g.textContent='';
  var okc=function(p){return state.ch==='all'||p.channel===state.ch};
  if(state.type!=='Coming'){DATA.items.filter(function(p){return okc(p)&&(state.type==='all'||p.type===state.type)}).forEach(function(p){g.appendChild(card(p,'hub'))});
-  DATA.drops.filter(function(p){var ty=/Tees|Hoodies|Hats/.test(p.kind)?'Apparel':/Mugs|Home/.test(p.kind)?'Accessories':p.kind;return okc(p)&&(state.type==='all'||ty===state.type)}).forEach(function(p){g.appendChild(card(p,'hub','New design'))})}
+  DATA.drops.filter(function(p){var ty=/Tees|Hoodies|Hats/.test(p.kind)?'Apparel':/Mugs|Home|Bottles|Journals/.test(p.kind)?'Accessories':p.kind;return okc(p)&&(state.type==='all'||ty===state.type)}).forEach(function(p){g.appendChild(card(p,'hub','New design'))})}
  DATA.coming.filter(function(p){return okc(p)&&(state.type==='all'||state.type==='Coming'||p.type===state.type)}).forEach(function(p){g.appendChild(soon(p))});
  if(!g.children.length)g.appendChild(el('p',{class:'count'},'Nothing here yet. New products are on the way.'));
  document.querySelectorAll('[data-ch]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ch===state.ch)});
@@ -36,9 +36,9 @@ function chips(){TYPES.forEach(function(t){var b=el('button',{type:'button','dat
 function chans(){Object.keys(CH).filter(function(k){return k!=='studio'}).forEach(function(k){var c=CH[k],d=el('div',{class:'ch',style:'--c:'+c.c});
  d.appendChild(el('img',{src:c.icon,alt:'',width:56,height:56}));d.appendChild(el('b',null,c.name));d.appendChild(el('p',null,c.tag));
  var l=el('div',{class:'lk'}),s=el('a',{href:'#shop'},'Shop');s.onclick=function(){go('all',k)};l.appendChild(s);l.appendChild(el('a',{href:c.url,rel:'noopener'},'Watch on YouTube'));d.appendChild(l);$('chans').appendChild(d)})}
-function cats(){var img={'T-shirts':'crash-tee','Hoodies':'mm-hoodie-1','Hats':'crash-cap','Mugs':'atb-mug','Prints':'atb-poster','Ebooks':'crash-ebook'};
+function cats(){var img={'T-shirts':'fw-crashwright-seal-tee.png','Hoodies':'fw-machine-meltdowns-back-logo-hoodie.png','Hats':'fw-crashwright-seal-cap.png','Mugs':'fw-after-the-bite-grandads-kitchen-wraparound-mug.png','Prints':'fw-after-the-bite-journey-of-a-bite-kitchen-poster.png','Ebooks':'crash-ebook.jpg'};
  [['T-shirts','Apparel'],['Hoodies','Apparel'],['Hats','Accessories'],['Mugs','Accessories'],['Prints','Prints'],['Ebooks','Ebooks']].forEach(function(x){
-  var a=el('a',{class:'cat',href:'#shop'}),d=el('div');d.appendChild(el('img',{src:'assets/drops/'+img[x[0]]+'.jpg',alt:'',loading:'lazy'}));a.appendChild(d);a.appendChild(el('b',null,x[0]));a.onclick=function(){go(x[1])};$('cats').appendChild(a)})}
+  var a=el('a',{class:'cat',href:'#shop'}),d=el('div');d.appendChild(el('img',{src:'assets/drops/'+img[x[0]],alt:'',loading:'lazy'}));a.appendChild(d);a.appendChild(el('b',null,x[0]));a.onclick=function(){go(x[1])};$('cats').appendChild(a)})}
 function videos(feed){var all=[];Object.keys(feed.channels||{}).forEach(function(k){(feed.channels[k]||[]).slice(0,2).forEach(function(v){all.push({k:k,v:v})})});
  all.sort(function(a,b){return String(b.v.published).localeCompare(String(a.v.published))});if(!all.length)return;$('vids').textContent='';
  var n=0;Object.keys(feed.channels).forEach(function(k){n+=feed.channels[k].length});$('epc').textContent=n;

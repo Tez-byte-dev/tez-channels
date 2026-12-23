@@ -36,6 +36,16 @@
  ],
  "coming": [
   {
+   "title": "Short read: Can AI Do Your Books?",
+   "channel": "ai",
+   "type": "Ebooks"
+  },
+  {
+   "title": "AI Automation Pack for Small Businesses",
+   "channel": "ai",
+   "type": "Ebooks"
+  },
+  {
    "title": "Grandad's Kitchen Puzzles (large print)",
    "channel": "atb",
    "type": "Books"
@@ -84,8 +94,9 @@
    "title": "Inside a Nuclear Power Plant Poster (Cutaway)",
    "channel": "hm",
    "kind": "Prints",
-   "price": 29,
-   "image": "assets/drops/hm-poster-cutaway.jpg"
+   "price": 22,
+   "image": "assets/drops/fw-hidden-machinery-nuclear-plant-cutaway-poster.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-nuclear-plant-cutaway-poster"
   },
   {
    "title": "Black Tuesday Halftone Tee",
@@ -115,8 +126,9 @@
    "title": "Journey of a Bite Kitchen Poster",
    "channel": "atb",
    "kind": "Prints",
-   "price": 27,
-   "image": "assets/drops/atb-poster.jpg"
+   "price": 21,
+   "image": "assets/drops/fw-after-the-bite-journey-of-a-bite-kitchen-poster.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-journey-of-a-bite-kitchen-poster"
   },
   {
    "title": "Machine Meltdowns Back-logo Hoodie",
@@ -130,8 +142,9 @@
    "title": "Inside a Nuclear Power Plant Poster (X-ray)",
    "channel": "hm",
    "kind": "Prints",
-   "price": 29,
-   "image": "assets/drops/hm-poster-xray.jpg"
+   "price": 22,
+   "image": "assets/drops/fw-hidden-machinery-nuclear-plant-x-ray-poster.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-nuclear-plant-x-ray-poster"
   },
   {
    "title": "Crashwright Seal Back-print Hoodie",
@@ -142,26 +155,12 @@
    "link": "https://shop.tezmediahq.com/products/crashwright-halftone-seal-hoodie"
   },
   {
-   "title": "Crashwright Hoodie",
-   "channel": "crash",
-   "kind": "Hoodies",
-   "price": 52,
-   "image": "assets/drops/crash-hoodie.jpg"
-  },
-  {
    "title": "Grandad Back-print Hoodie",
    "channel": "atb",
    "kind": "Hoodies",
    "price": 52,
    "image": "assets/drops/fw-after-the-bite-halftone-grandad-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-halftone-grandad-hoodie"
-  },
-  {
-   "title": "Grandad Kitchen Mug",
-   "channel": "atb",
-   "kind": "Mugs",
-   "price": 18,
-   "image": "assets/drops/atb-mug.jpg"
   },
   {
    "title": "Chat Bubbles All-over Mug",
@@ -188,26 +187,12 @@
    "link": "https://shop.tezmediahq.com/products/crashwright-1929-ticker-board-mug"
   },
   {
-   "title": "Crashwright Ledger Mug",
-   "channel": "crash",
-   "kind": "Mugs",
-   "price": 18,
-   "image": "assets/drops/crash-mug.jpg"
-  },
-  {
    "title": "Red Gingham Fruit Mug",
    "channel": "atb",
    "kind": "Mugs",
    "price": 18,
    "image": "assets/drops/fw-after-the-bite-red-gingham-fruit-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-red-gingham-fruit-mug"
-  },
-  {
-   "title": "Grandad Tea Towel",
-   "channel": "atb",
-   "kind": "Home",
-   "price": 22,
-   "image": "assets/drops/atb-towel.jpg"
   },
   {
    "title": "?! Bubble Embroidered Cap",
@@ -224,13 +209,6 @@
    "price": 27,
    "image": "assets/drops/fw-hidden-machinery-gear-logo-tee.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-logo-tee"
-  },
-  {
-   "title": "Crashwright Seal Cap (coin under-brim)",
-   "channel": "crash",
-   "kind": "Hats",
-   "price": 28,
-   "image": "assets/drops/crash-pt-hat-1.jpg"
   },
   {
    "title": "Crashwright Seal Cap",
@@ -268,8 +246,9 @@
    "title": "Anatomy of a Bubble Print",
    "channel": "crash",
    "kind": "Prints",
-   "price": 39,
-   "image": "assets/drops/crash-print.jpg"
+   "price": 29,
+   "image": "assets/drops/fw-crashwright-anatomy-of-a-bubble-print.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-anatomy-of-a-bubble-print"
   },
   {
    "title": "Crashwright Minimal Seal Tee",
@@ -299,8 +278,9 @@
    "title": "Ebook: 10 Manias in 10 Charts",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": 9,
-   "image": "assets/drops/crash-ebook.jpg"
+   "price": "9",
+   "image": "assets/drops/crash-ebook.jpg",
+   "link": "https://payhip.com/b/0cnmR"
   },
   {
    "title": "'HUMAN!!!' Stripes Tee",
@@ -319,32 +299,20 @@
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-cap"
   },
   {
-   "title": "Ticker Varsity Stripes Tee (all-over)",
-   "channel": "crash",
-   "kind": "Tees",
-   "price": 32,
-   "image": "assets/drops/crash-pt-tee-3.jpg"
-  },
-  {
-   "title": "A5 Mini Print Set (4 prints)",
+   "title": "A5 Mini Prints (printable, 4 designs)",
    "channel": "hm",
    "kind": "Prints",
-   "price": 19,
-   "image": "assets/drops/hm-a5-set.jpg"
-  },
-  {
-   "title": "Food Icon Varsity Stripes Tee (all-over)",
-   "channel": "atb",
-   "kind": "Tees",
-   "price": 32,
-   "image": "assets/drops/atb-pt-tee-3.jpg"
+   "price": "6",
+   "image": "assets/drops/hm-a5-set.jpg",
+   "link": "https://payhip.com/b/0kmxp"
   },
   {
    "title": "Ebook: Inside 20 Everyday Machines",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": 12,
-   "image": "assets/drops/hm-ebook-20.jpg"
+   "price": "12",
+   "image": "assets/drops/hm-ebook-20.jpg",
+   "link": "https://payhip.com/b/5cCNb"
   },
   {
    "title": "Chat Bubbles All-over Hoodie",
@@ -358,8 +326,9 @@
    "title": "Ebook: When Machines Fail",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": 9,
-   "image": "assets/drops/hm-ebook-fail.jpg"
+   "price": "9",
+   "image": "assets/drops/hm-ebook-fail.jpg",
+   "link": "https://payhip.com/b/vHjJd"
   },
   {
    "title": "Coins All-over Hoodie",
@@ -373,8 +342,9 @@
    "title": "Short read: How Your Car Key Decides Who Gets In",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": 5,
-   "image": "assets/drops/hm-ebook-carkey.jpg"
+   "price": "5",
+   "image": "assets/drops/hm-ebook-carkey.jpg",
+   "link": "https://payhip.com/b/TR6sk"
   },
   {
    "title": "Gingham Block All-over Hoodie",
@@ -388,8 +358,9 @@
    "title": "Short read: Inside the Black Box",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": 5,
-   "image": "assets/drops/hm-ebook-blackbox.jpg"
+   "price": "5",
+   "image": "assets/drops/hm-ebook-blackbox.jpg",
+   "link": "https://payhip.com/b/rPvVA"
   },
   {
    "title": "Support Chat Wraparound Mug",
@@ -403,8 +374,25 @@
    "title": "Classroom STEM Pack: The Fridge",
    "channel": "hm",
    "kind": "Classroom",
-   "price": 4,
-   "image": "assets/drops/hm-stem.jpg"
+   "price": "4",
+   "image": "assets/drops/hm-stem.jpg",
+   "link": "https://payhip.com/b/Tea6j"
+  },
+  {
+   "title": "Classroom STEM Pack: Train Wheels",
+   "channel": "hm",
+   "kind": "Classroom",
+   "price": "4",
+   "image": "assets/drops/hm-stem.jpg",
+   "link": "https://payhip.com/b/w72tU"
+  },
+  {
+   "title": "Classroom STEM Pack: The Lift",
+   "channel": "hm",
+   "kind": "Classroom",
+   "price": "4",
+   "image": "assets/drops/hm-stem.jpg",
+   "link": "https://payhip.com/b/OEtDT"
   },
   {
    "title": "Crashwright Coins Mug",
@@ -447,172 +435,236 @@
    "link": "https://shop.tezmediahq.com/products/after-the-bite-navy-two-tone-mug"
   },
   {
-   "title": "'HUMAN!!!' Under-brim Cap",
-   "channel": "ai",
-   "kind": "Hats",
-   "price": 28,
-   "image": "assets/drops/mm-cap-2.jpg"
-  },
-  {
-   "title": "Ledger Check Cap",
-   "channel": "crash",
-   "kind": "Hats",
-   "price": 28,
-   "image": "assets/drops/crash-pt-hat-2.jpg"
-  },
-  {
-   "title": "Gingham Fruit Under-brim Cap",
-   "channel": "atb",
-   "kind": "Hats",
-   "price": 28,
-   "image": "assets/drops/atb-pt-hat-2.jpg"
-  },
-  {
-   "title": "AI Automation Pack for Small Businesses",
-   "channel": "ai",
-   "kind": "Digital",
-   "price": 39,
-   "image": "assets/drops/mm-pack.jpg"
-  },
-  {
    "title": "Ebook: 25 Jobs AI Can Do in Your Small Business",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 15,
-   "image": "assets/drops/mm-ebook-25.jpg"
+   "price": "15",
+   "image": "assets/drops/mm-ebook-25.jpg",
+   "link": "https://payhip.com/b/K5xyV"
   },
   {
    "title": "Prompt Pack: Café",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 12,
-   "image": "assets/drops/mm-pp-cafe.jpg"
+   "price": "12",
+   "image": "assets/drops/mm-pp-cafe.jpg",
+   "link": "https://payhip.com/b/0nNul"
   },
   {
    "title": "Prompt Pack: Plumber",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 12,
-   "image": "assets/drops/mm-pp-plumber.jpg"
+   "price": "12",
+   "image": "assets/drops/mm-pp-plumber.jpg",
+   "link": "https://payhip.com/b/FKf92"
   },
   {
    "title": "Prompt Pack: Estate Agent",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 12,
-   "image": "assets/drops/mm-pp-estate.jpg"
-  },
-  {
-   "title": "Short read: Can AI Do Your Books?",
-   "channel": "ai",
-   "kind": "Ebooks",
-   "price": 9,
-   "image": "assets/drops/mm-ebook-books.jpg"
+   "price": "12",
+   "image": "assets/drops/mm-pp-estate.jpg",
+   "link": "https://payhip.com/b/qaBT7"
   },
   {
    "title": "Short read: Before You Install an AI Skill",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 9,
-   "image": "assets/drops/mm-ebook-skill.jpg"
+   "price": "9",
+   "image": "assets/drops/mm-ebook-skill.jpg",
+   "link": "https://payhip.com/b/5Q0vJ"
   },
   {
    "title": "Free: AI Tools Checklist",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": 0,
-   "image": "assets/drops/mm-checklist.jpg"
+   "price": "0",
+   "image": "assets/drops/mm-checklist.jpg",
+   "link": "https://payhip.com/b/HTnSi"
   },
   {
    "title": "Ebook: The Great Frauds",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": 9,
-   "image": "assets/drops/crash-ebook-frauds.jpg"
+   "price": "9",
+   "image": "assets/drops/crash-ebook-frauds.jpg",
+   "link": "https://payhip.com/b/fa4Or"
   },
   {
    "title": "Short read: The Idea Was Right (dot-com)",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": 7,
-   "image": "assets/drops/crash-ebook-dotcom.jpg"
+   "price": "7",
+   "image": "assets/drops/crash-ebook-dotcom.jpg",
+   "link": "https://payhip.com/b/Zk0j9"
   },
   {
    "title": "Short read: The Corralito (Argentina 2001)",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": 7,
-   "image": "assets/drops/crash-ebook-corralito.jpg"
+   "price": "7",
+   "image": "assets/drops/crash-ebook-corralito.jpg",
+   "link": "https://payhip.com/b/b3ajL"
   },
   {
-   "title": "Crash Calendar 2027",
+   "title": "Crash Calendar 2027 (printable)",
    "channel": "crash",
    "kind": "Prints",
-   "price": 25,
-   "image": "assets/drops/crash-calendar.jpg"
+   "price": "9",
+   "image": "assets/drops/crash-calendar.jpg",
+   "link": "https://payhip.com/b/mRNi1"
   },
   {
-   "title": "Classroom: Economic History Lesson (each)",
+   "title": "Classroom Lesson 1: What Is a Bubble?",
    "channel": "crash",
    "kind": "Classroom",
-   "price": 6,
-   "image": "assets/drops/crash-classroom.jpg"
+   "price": "6",
+   "image": "assets/drops/crash-classroom.jpg",
+   "link": "https://payhip.com/b/v4PfL"
+  },
+  {
+   "title": "Classroom Lesson 2: Borrowed Money and the 1929 Crash",
+   "channel": "crash",
+   "kind": "Classroom",
+   "price": "6",
+   "image": "assets/drops/crash-classroom.jpg",
+   "link": "https://payhip.com/b/zXrSR"
+  },
+  {
+   "title": "Classroom Lesson 3: Too Good to Be True (Ponzi)",
+   "channel": "crash",
+   "kind": "Classroom",
+   "price": "6",
+   "image": "assets/drops/crash-classroom.jpg",
+   "link": "https://payhip.com/b/5ce3F"
   },
   {
    "title": "Large-print Guide: What Happens Inside When You Eat It",
    "channel": "atb",
    "kind": "Ebooks",
-   "price": 12,
-   "image": "assets/drops/atb-guide.jpg"
+   "price": "12",
+   "image": "assets/drops/atb-guide.jpg",
+   "link": "https://payhip.com/b/irmhe"
   },
   {
    "title": "Ebook: Waking at Night to Pee After 60",
    "channel": "atb",
    "kind": "Ebooks",
-   "price": 5.99,
-   "image": "assets/drops/atb-ebook-night.jpg"
+   "price": "5.99",
+   "image": "assets/drops/atb-ebook-night.jpg",
+   "link": "https://payhip.com/b/UtbZG"
   },
   {
    "title": "Ebook: Your Kidneys After 60",
    "channel": "atb",
    "kind": "Ebooks",
-   "price": 5.99,
-   "image": "assets/drops/atb-ebook-kidneys.jpg"
+   "price": "5.99",
+   "image": "assets/drops/atb-ebook-kidneys.jpg",
+   "link": "https://payhip.com/b/81gNV"
   },
   {
    "title": "Ebook: Muscle After 60",
    "channel": "atb",
    "kind": "Ebooks",
-   "price": 5.99,
-   "image": "assets/drops/atb-ebook-muscle.jpg"
+   "price": "5.99",
+   "image": "assets/drops/atb-ebook-muscle.jpg",
+   "link": "https://payhip.com/b/e82Go"
   },
   {
    "title": "Kitchen Body Map Wall Chart (printable)",
    "channel": "atb",
    "kind": "Prints",
-   "price": 6,
-   "image": "assets/drops/atb-bodymap.jpg"
+   "price": "6",
+   "image": "assets/drops/atb-bodymap.jpg",
+   "link": "https://payhip.com/b/IZbih"
   },
   {
    "title": "Grandad's Kitchen Activity Pack (care homes)",
    "channel": "atb",
    "kind": "Classroom",
-   "price": 19,
-   "image": "assets/drops/atb-carehome.jpg"
+   "price": "19",
+   "image": "assets/drops/atb-carehome.jpg",
+   "link": "https://payhip.com/b/tYGwe"
   },
   {
    "title": "3D Wallpaper Pack (8 designs, 4K + phone)",
    "channel": "hm",
    "kind": "Prints",
-   "price": 7,
-   "image": "assets/drops/hm-wallpapers.jpg"
+   "price": "7",
+   "image": "assets/drops/hm-wallpapers.jpg",
+   "link": "https://payhip.com/b/ubQrH"
   },
   {
    "title": "Inside the Machine 2027 Wall Calendar",
    "channel": "hm",
    "kind": "Prints",
-   "price": 27,
-   "image": "assets/drops/hm-calendar.jpg"
+   "price": 24,
+   "image": "assets/drops/fw-hidden-machinery-2027-calendar.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-2027-calendar"
+  },
+  {
+   "title": "Hidden Machinery Insulated Bottle",
+   "channel": "hm",
+   "kind": "Bottles",
+   "price": 34,
+   "image": "assets/drops/fw-hidden-machinery-insulated-bottle.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-insulated-bottle"
+  },
+  {
+   "title": "After The Bite 'Sip, Refill, Repeat' Bottle",
+   "channel": "atb",
+   "kind": "Bottles",
+   "price": 34,
+   "image": "assets/drops/fw-after-the-bite-sip-refill-repeat-bottle.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-sip-refill-repeat-bottle"
+  },
+  {
+   "title": "Crashwright Insulated Bottle",
+   "channel": "crash",
+   "kind": "Bottles",
+   "price": 34,
+   "image": "assets/drops/fw-crashwright-insulated-bottle.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-insulated-bottle"
+  },
+  {
+   "title": "Machine Meltdowns Insulated Bottle",
+   "channel": "ai",
+   "kind": "Bottles",
+   "price": 34,
+   "image": "assets/drops/fw-machine-meltdowns-insulated-bottle.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-insulated-bottle"
+  },
+  {
+   "title": "Hidden Machinery Field Notes Journal",
+   "channel": "hm",
+   "kind": "Journals",
+   "price": 24,
+   "image": "assets/drops/fw-hidden-machinery-field-notes-journal.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-field-notes-journal"
+  },
+  {
+   "title": "Grandad's Kitchen Notebook",
+   "channel": "atb",
+   "kind": "Journals",
+   "price": 24,
+   "image": "assets/drops/fw-after-the-bite-grandads-kitchen-notebook.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-grandads-kitchen-notebook"
+  },
+  {
+   "title": "Crashwright Ledger Journal",
+   "channel": "crash",
+   "kind": "Journals",
+   "price": 24,
+   "image": "assets/drops/fw-crashwright-ledger-journal.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-ledger-journal"
+  },
+  {
+   "title": "Machine Meltdowns 'Talk to a Human' Journal",
+   "channel": "ai",
+   "kind": "Journals",
+   "price": 24,
+   "image": "assets/drops/fw-machine-meltdowns-talk-to-a-human-journal.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-talk-to-a-human-journal"
   }
  ]
 }
