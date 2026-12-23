@@ -1,4 +1,4 @@
-// TEZ Media HQ hub: renders channels, latest videos and posts from feed.json.
+// TEZ Media Group hub: renders channels, latest videos and posts from feed.json.
 // feed.json is rewritten by n8n (Flow 2 "Hub feed"); this file never needs editing for new content.
 (function(){
 var CH=[

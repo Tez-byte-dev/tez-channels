@@ -1,4 +1,4 @@
-// TEZ Media HQ storefront: renders products.json (shop, new designs, coming soon) and feed.json (latest episodes).
+// TEZ Media Group storefront: renders products.json (shop, new designs, coming soon) and feed.json (latest episodes).
 // To add or change a product, edit products.json only. Checkout happens on shop.tezmediahq.com (Fourthwall).
 (function(){
 var CH={
@@ -6,7 +6,7 @@ var CH={
  atb:{name:'After The Bite',tag:'What everyday food really does inside your body.',icon:'assets/atb-icon.jpg',url:'https://www.youtube.com/@AfterTheBiteTV',c:'#F2B84B'},
  crash:{name:'Crashwright',tag:'True money disasters, told as stories.',icon:'assets/crashwright-icon.jpg',url:'https://www.youtube.com/channel/UCf2dSAZsUjRLJn9uqyGRXmA',c:'#E0604F'},
  ai:{name:'Machine Meltdowns',tag:'True stories of AI going wrong, and why.',icon:'assets/mm-icon.jpg',url:'https://www.youtube.com/channel/UCY3WWnKsdK17WzRKSq7UhTg',c:'#9B8CFF'},
- studio:{name:'TEZ Media HQ',tag:'Studio classics',icon:'assets/favicon.png',url:'#',c:'#F5C542'}
+ studio:{name:'TEZ Media Group',tag:'Studio classics',icon:'assets/favicon.png',url:'#',c:'#F5C542'}
 };
 var TYPES=['all','Apparel','Accessories','Prints','Ebooks','Bundles','Books','Classroom','Services','Coming'];
 var state={ch:'all',type:'all'},DATA={items:[],coming:[],drops:[]},$=function(i){return document.getElementById(i)};
