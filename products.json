@@ -214,7 +214,8 @@
    "channel": "ai",
    "kind": "Hats",
    "price": 28,
-   "image": "assets/drops/mm-cap-1.jpg"
+   "image": "assets/drops/fw-machine-meltdowns-bubble-embroidered-cap.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-bubble-embroidered-cap"
   },
   {
    "title": "Hidden Machinery Gear Logo Tee",
@@ -236,14 +237,16 @@
    "channel": "crash",
    "kind": "Hats",
    "price": 28,
-   "image": "assets/drops/crash-cap.jpg"
+   "image": "assets/drops/fw-crashwright-seal-cap.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-seal-cap"
   },
   {
    "title": "Grandad Patch Cap",
    "channel": "atb",
    "kind": "Hats",
    "price": 28,
-   "image": "assets/drops/atb-pt-hat-1.jpg"
+   "image": "assets/drops/fw-after-the-bite-grandad-patch-cap.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-grandad-patch-cap"
   },
   {
    "title": "Inside the Machine Hoodie",
@@ -312,7 +315,8 @@
    "channel": "hm",
    "kind": "Hats",
    "price": 28,
-   "image": "assets/drops/hm-cap.jpg"
+   "image": "assets/drops/fw-hidden-machinery-gear-cap.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-cap"
   },
   {
    "title": "Ticker Varsity Stripes Tee (all-over)",
@@ -347,7 +351,8 @@
    "channel": "ai",
    "kind": "Hoodies",
    "price": 59,
-   "image": "assets/drops/mm-hoodie-2.jpg"
+   "image": "assets/drops/fw-machine-meltdowns-chat-bubbles-all-over-hoodie.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-chat-bubbles-all-over-hoodie"
   },
   {
    "title": "Ebook: When Machines Fail",
