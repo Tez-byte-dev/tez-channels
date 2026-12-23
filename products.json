@@ -168,14 +168,16 @@
    "channel": "ai",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/mm-mug-1.jpg"
+   "image": "assets/drops/fw-machine-meltdowns-chat-bubbles-all-over-mug.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-chat-bubbles-all-over-mug"
   },
   {
    "title": "X-ray Reactor Tee",
    "channel": "hm",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/hm-tee.jpg"
+   "image": "assets/drops/fw-hidden-machinery-x-ray-reactor-tee.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-x-ray-reactor-tee"
   },
   {
    "title": "1929 Ticker Board Mug",
@@ -197,7 +199,8 @@
    "channel": "atb",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/atb-pt-mug-1.jpg"
+   "image": "assets/drops/fw-after-the-bite-red-gingham-fruit-mug.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-red-gingham-fruit-mug"
   },
   {
    "title": "Grandad Tea Towel",
@@ -218,7 +221,8 @@
    "channel": "hm",
    "kind": "Tees",
    "price": 27,
-   "image": "assets/drops/hm-tee-chest.jpg"
+   "image": "assets/drops/fw-hidden-machinery-gear-logo-tee.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-logo-tee"
   },
   {
    "title": "Crashwright Seal Cap (coin under-brim)",
@@ -246,7 +250,8 @@
    "channel": "hm",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/hm-hoodie.jpg"
+   "image": "assets/drops/fw-hidden-machinery-inside-the-machine-hoodie.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-inside-the-machine-hoodie"
   },
   {
    "title": "Machine Meltdowns Minimal Tee",
@@ -276,14 +281,16 @@
    "channel": "hm",
    "kind": "Mugs",
    "price": 19,
-   "image": "assets/drops/hm-mug.jpg"
+   "image": "assets/drops/fw-hidden-machinery-x-ray-reactor-mug.png",
+   "link": "https://shop.tezmediahq.com/products/hidden-machinery-x-ray-reactor-mug"
   },
   {
    "title": "Gingham Banana Badge Tee",
    "channel": "atb",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/atb-pt-tee-2.jpg"
+   "image": "assets/drops/fw-after-the-bite-gingham-banana-badge-tee.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-gingham-banana-badge-tee"
   },
   {
    "title": "Ebook: 10 Manias in 10 Charts",
@@ -382,7 +389,8 @@
    "channel": "ai",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/mm-mug-2.jpg"
+   "image": "assets/drops/fw-machine-meltdowns-support-chat-wraparound-mug.png",
+   "link": "https://shop.tezmediahq.com/products/machine-meltdowns-support-chat-wraparound-mug"
   },
   {
    "title": "Classroom STEM Pack: The Fridge",
@@ -396,14 +404,16 @@
    "channel": "crash",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/crash-pt-mug-1.jpg"
+   "image": "assets/drops/fw-crashwright-coins-mug.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-coins-mug"
   },
   {
    "title": "Grandad's Kitchen Wraparound Mug",
    "channel": "atb",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/atb-pt-mug-2.jpg"
+   "image": "assets/drops/fw-after-the-bite-grandads-kitchen-wraparound-mug.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-grandads-kitchen-wraparound-mug"
   },
   {
    "title": "'I can help with that!' Red Mug",
@@ -418,7 +428,8 @@
    "channel": "crash",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/crash-pt-mug-3.jpg"
+   "image": "assets/drops/fw-crashwright-oxblood-two-tone-mug.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-oxblood-two-tone-mug"
   },
   {
    "title": "Navy Food Band Mug",
