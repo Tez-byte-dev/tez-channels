@@ -366,7 +366,8 @@
    "channel": "crash",
    "kind": "Hoodies",
    "price": 59,
-   "image": "assets/drops/crash-pt-hoodie-2.jpg"
+   "image": "assets/drops/fw-crashwright-coins-all-over-hoodie.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-coins-all-over-hoodie"
   },
   {
    "title": "Short read: How Your Car Key Decides Who Gets In",
@@ -380,7 +381,8 @@
    "channel": "atb",
    "kind": "Hoodies",
    "price": 59,
-   "image": "assets/drops/atb-pt-hoodie-2.jpg"
+   "image": "assets/drops/fw-after-the-bite-gingham-block-all-over-hoodie.png",
+   "link": "https://shop.tezmediahq.com/products/after-the-bite-gingham-block-all-over-hoodie"
   },
   {
    "title": "Short read: Inside the Black Box",
