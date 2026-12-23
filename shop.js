@@ -46,7 +46,7 @@ function videos(feed){var all=[];Object.keys(feed.channels||{}).forEach(function
   a.appendChild(el('img',{src:x.v.thumb||'https://i.ytimg.com/vi/'+x.v.id+'/mqdefault.jpg',alt:'',loading:'lazy',width:320,height:180}));
   a.appendChild(el('small',null,c.name));a.appendChild(el('b',null,x.v.title));$('vids').appendChild(a)})}
 function start(d){DATA=d;DATA.drops=d.drops||[];
- var col=$('collage'),pics=[];['crash-print','mm-tee-1','atb-mug'].forEach(function(n){DATA.drops.forEach(function(p){if(p.image.indexOf(n)>-1)pics.push(p)})});
+ var col=$('collage'),pics=[];['fw-hidden-machinery-cutaway-reactor-tee-white','fw-after-the-bite-lets-see-grandad-mug','fw-crashwright-anatomy-of-a-bubble-print'].forEach(function(n){DATA.drops.forEach(function(p){if(p.image.indexOf(n)>-1){if(pics.indexOf(p)<0)pics.push(p)}})});
  pics.forEach(function(p){col.appendChild(el('img',{src:p.image,alt:p.title}))});
  DATA.drops.slice(0,8).forEach(function(p){$('drops').appendChild(card(p,'drops','New'))});
  cats();$('count').textContent=(d.items.length+DATA.drops.length)+' products · '+d.coming.length+' coming soon';draw()}
