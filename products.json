@@ -41,11 +41,6 @@
    "type": "Ebooks"
   },
   {
-   "title": "AI Automation Pack for Small Businesses",
-   "channel": "ai",
-   "type": "Ebooks"
-  },
-  {
    "title": "Grandad's Kitchen Puzzles (large print)",
    "channel": "atb",
    "type": "Books"
@@ -433,6 +428,14 @@
    "price": 18,
    "image": "assets/drops/fw-after-the-bite-navy-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-navy-two-tone-mug"
+  },
+  {
+   "title": "AI Automation Pack for Small Businesses",
+   "channel": "ai",
+   "kind": "Digital",
+   "price": 39,
+   "image": "assets/drops/mm-pack.jpg",
+   "link": "https://payhip.com/b/c51Gz"
   },
   {
    "title": "Ebook: 25 Jobs AI Can Do in Your Small Business",
