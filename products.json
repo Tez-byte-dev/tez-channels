@@ -5,7 +5,7 @@
    "title": "TEZ Media HQ Signal Cap (Black)",
    "channel": "studio",
    "type": "Apparel",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-tez-media-hq-signal-cap-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-cap-black"
   },
@@ -13,7 +13,7 @@
    "title": "TEZ Media HQ Signal Mug",
    "channel": "studio",
    "type": "Accessories",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-tez-media-hq-signal-mug.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-mug"
   },
@@ -21,7 +21,7 @@
    "title": "TEZ Media HQ Signal Hoodie",
    "channel": "studio",
    "type": "Apparel",
-   "price": 52,
+   "price": "49",
    "image": "assets/drops/fw-tez-media-hq-signal-hoodie-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-hoodie-black"
   },
@@ -29,7 +29,7 @@
    "title": "TEZ Media HQ Signal Tee",
    "channel": "studio",
    "type": "Apparel",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-tez-media-hq-signal-tee-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-tee-black"
   }
@@ -89,7 +89,7 @@
    "title": "Short read: When the AC Stops",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": "5.99",
+   "price": "4.99",
    "image": "assets/drops/hm-short-ac.jpg",
    "link": "https://payhip.com/b/lQEgu"
   },
@@ -105,7 +105,7 @@
    "title": "The Hook Ladder: AI ad prompts",
    "channel": "ai",
    "kind": "Digital",
-   "price": "12",
+   "price": "10",
    "image": "assets/drops/mm-hook-ladder.jpg",
    "link": "https://payhip.com/b/ipzQX"
   },
@@ -121,7 +121,7 @@
    "title": "Short read: Spot the Scam Before It Spots You",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": "5.99",
+   "price": "4.99",
    "image": "assets/drops/crash-short-scam.jpg",
    "link": "https://payhip.com/b/4Hhju"
   },
@@ -137,7 +137,7 @@
    "title": "Short read: The Bread Basket and Your Blood Sugar",
    "channel": "atb",
    "kind": "Ebooks",
-   "price": "5.99",
+   "price": "4.99",
    "image": "assets/drops/atb-short-bread.jpg",
    "link": "https://payhip.com/b/FshPm"
   },
@@ -174,10 +174,74 @@
    "link": "https://payhip.com/b/WVXRP"
   },
   {
+   "title": "Bundle: Crashwright Classroom, all 3 lessons",
+   "channel": "crash",
+   "kind": "Bundles",
+   "price": "14",
+   "image": "assets/drops/bundle-cw-classroom.jpg",
+   "link": "https://payhip.com/b/hDayw"
+  },
+  {
+   "title": "Bundle: Hidden Machinery STEM Packs (3)",
+   "channel": "hm",
+   "kind": "Bundles",
+   "price": "10",
+   "image": "assets/drops/bundle-hm-stem.jpg",
+   "link": "https://payhip.com/b/Romuz"
+  },
+  {
+   "title": "Bundle: Machine Meltdowns, all 4 prompt packs",
+   "channel": "ai",
+   "kind": "Bundles",
+   "price": "29",
+   "image": "assets/drops/bundle-mm-prompts.jpg",
+   "link": "https://payhip.com/b/UtM7Y"
+  },
+  {
+   "title": "Starter Pack: Hidden Machinery",
+   "channel": "hm",
+   "kind": "Bundles",
+   "price": "12.99",
+   "image": "assets/drops/bundle-hm-starter.jpg",
+   "link": "https://payhip.com/b/hQmXW"
+  },
+  {
+   "title": "Starter Pack: Machine Meltdowns",
+   "channel": "ai",
+   "kind": "Bundles",
+   "price": "15.99",
+   "image": "assets/drops/bundle-mm-starter.jpg",
+   "link": "https://payhip.com/b/rKA0Z"
+  },
+  {
+   "title": "Starter Pack: Crashwright",
+   "channel": "crash",
+   "kind": "Bundles",
+   "price": "9.99",
+   "image": "assets/drops/bundle-cw-starter.jpg",
+   "link": "https://payhip.com/b/TUD96"
+  },
+  {
+   "title": "Starter Pack: After The Bite",
+   "channel": "atb",
+   "kind": "Bundles",
+   "price": "12.99",
+   "image": "assets/drops/bundle-atb-starter.jpg",
+   "link": "https://payhip.com/b/9knc1"
+  },
+  {
+   "title": "Grandad's Kitchen Activity Pack (care-home licence)",
+   "channel": "atb",
+   "kind": "Classroom",
+   "price": "29",
+   "image": "assets/drops/atb-carehome.jpg",
+   "link": "https://payhip.com/b/nD3Lo"
+  },
+  {
    "title": "Machine Meltdowns 'Talk to a Human' Tee",
    "channel": "ai",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-machine-meltdowns-talk-to-a-human-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-talk-to-a-human-tee"
   },
@@ -193,7 +257,7 @@
    "title": "Black Tuesday Halftone Tee",
    "channel": "crash",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-crashwright-black-tuesday-halftone-tee.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-black-tuesday-halftone-tee"
   },
@@ -201,7 +265,7 @@
    "title": "Crashwright Seal Tee",
    "channel": "crash",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-crashwright-seal-tee.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-seal-tee"
   },
@@ -209,7 +273,7 @@
    "title": "Grandad's Kitchen Vintage Tee",
    "channel": "atb",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-after-the-bite-grandads-kitchen-vintage-tee.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-grandads-kitchen-vintage-tee"
   },
@@ -225,7 +289,7 @@
    "title": "Machine Meltdowns Back-logo Hoodie",
    "channel": "ai",
    "kind": "Hoodies",
-   "price": 52,
+   "price": "49",
    "image": "assets/drops/fw-machine-meltdowns-back-logo-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-back-logo-hoodie"
   },
@@ -241,7 +305,7 @@
    "title": "Crashwright Seal Back-print Hoodie",
    "channel": "crash",
    "kind": "Hoodies",
-   "price": 52,
+   "price": "49",
    "image": "assets/drops/fw-crashwright-halftone-seal-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-halftone-seal-hoodie"
   },
@@ -249,7 +313,7 @@
    "title": "Grandad Back-print Hoodie",
    "channel": "atb",
    "kind": "Hoodies",
-   "price": 52,
+   "price": "49",
    "image": "assets/drops/fw-after-the-bite-halftone-grandad-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-halftone-grandad-hoodie"
   },
@@ -265,7 +329,7 @@
    "title": "X-ray Reactor Tee",
    "channel": "hm",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-hidden-machinery-x-ray-reactor-tee.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-x-ray-reactor-tee"
   },
@@ -273,7 +337,7 @@
    "title": "Cutaway Reactor Tee (White)",
    "channel": "hm",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-hidden-machinery-cutaway-reactor-tee-white.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-cutaway-reactor-tee-white"
   },
@@ -281,7 +345,7 @@
    "title": "1929 Ticker Board Mug",
    "channel": "crash",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-crashwright-1929-ticker-board-mug.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-1929-ticker-board-mug"
   },
@@ -289,7 +353,7 @@
    "title": "Red Gingham Fruit Mug",
    "channel": "atb",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-after-the-bite-red-gingham-fruit-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-red-gingham-fruit-mug"
   },
@@ -297,7 +361,7 @@
    "title": "?! Bubble Embroidered Cap",
    "channel": "ai",
    "kind": "Hats",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-machine-meltdowns-bubble-embroidered-cap.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-bubble-embroidered-cap"
   },
@@ -305,7 +369,7 @@
    "title": "Hidden Machinery Gear Logo Tee",
    "channel": "hm",
    "kind": "Tees",
-   "price": 27,
+   "price": "26",
    "image": "assets/drops/fw-hidden-machinery-gear-logo-tee.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-logo-tee"
   },
@@ -313,7 +377,7 @@
    "title": "Crashwright Seal Cap",
    "channel": "crash",
    "kind": "Hats",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-crashwright-seal-cap.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-seal-cap"
   },
@@ -321,7 +385,7 @@
    "title": "Grandad Patch Cap",
    "channel": "atb",
    "kind": "Hats",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-after-the-bite-grandad-patch-cap.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-grandad-patch-cap"
   },
@@ -329,7 +393,7 @@
    "title": "Inside the Machine Hoodie",
    "channel": "hm",
    "kind": "Hoodies",
-   "price": 52,
+   "price": "49",
    "image": "assets/drops/fw-hidden-machinery-inside-the-machine-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-inside-the-machine-hoodie"
   },
@@ -337,7 +401,7 @@
    "title": "Machine Meltdowns Minimal Tee",
    "channel": "ai",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-machine-meltdowns-minimal-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-minimal-tee"
   },
@@ -353,7 +417,7 @@
    "title": "Crashwright Minimal Seal Tee",
    "channel": "crash",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-crashwright-minimal-seal-tee.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-minimal-seal-tee"
   },
@@ -369,7 +433,7 @@
    "title": "Gingham Banana Badge Tee",
    "channel": "atb",
    "kind": "Tees",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-after-the-bite-gingham-banana-badge-tee.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-gingham-banana-badge-tee"
   },
@@ -385,7 +449,7 @@
    "title": "'HUMAN!!!' Stripes Tee",
    "channel": "ai",
    "kind": "Tees",
-   "price": 32,
+   "price": "26",
    "image": "assets/drops/fw-machine-meltdowns-human-stripes-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-human-stripes-tee"
   },
@@ -393,7 +457,7 @@
    "title": "Hidden Machinery Gear Cap",
    "channel": "hm",
    "kind": "Hats",
-   "price": 28,
+   "price": "26",
    "image": "assets/drops/fw-hidden-machinery-gear-cap.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-gear-cap"
   },
@@ -441,7 +505,7 @@
    "title": "Short read: How Your Car Key Decides Who Gets In",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": "5",
+   "price": "4.99",
    "image": "assets/drops/hm-ebook-carkey.jpg",
    "link": "https://payhip.com/b/TR6sk"
   },
@@ -457,7 +521,7 @@
    "title": "Short read: Inside the Black Box",
    "channel": "hm",
    "kind": "Ebooks",
-   "price": "5",
+   "price": "4.99",
    "image": "assets/drops/hm-ebook-blackbox.jpg",
    "link": "https://payhip.com/b/rPvVA"
   },
@@ -497,7 +561,7 @@
    "title": "Crashwright Coins Mug",
    "channel": "crash",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-crashwright-coins-mug.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-coins-mug"
   },
@@ -513,7 +577,7 @@
    "title": "'Let's See' Grandad Mug",
    "channel": "atb",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-after-the-bite-lets-see-grandad-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-lets-see-grandad-mug"
   },
@@ -521,7 +585,7 @@
    "title": "'I can help with that!' Red Mug",
    "channel": "ai",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-machine-meltdowns-red-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-red-two-tone-mug"
   },
@@ -529,7 +593,7 @@
    "title": "Oxblood Two-tone Mug",
    "channel": "crash",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-crashwright-oxblood-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-oxblood-two-tone-mug"
   },
@@ -537,7 +601,7 @@
    "title": "Navy Food Band Mug",
    "channel": "atb",
    "kind": "Mugs",
-   "price": 18,
+   "price": "16",
    "image": "assets/drops/fw-after-the-bite-navy-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-navy-two-tone-mug"
   },
@@ -561,7 +625,7 @@
    "title": "Prompt Pack: Café",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": "12",
+   "price": "9",
    "image": "assets/drops/mm-pp-cafe.jpg",
    "link": "https://payhip.com/b/0nNul"
   },
@@ -569,7 +633,7 @@
    "title": "Prompt Pack: Plumber",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": "12",
+   "price": "9",
    "image": "assets/drops/mm-pp-plumber.jpg",
    "link": "https://payhip.com/b/FKf92"
   },
@@ -577,7 +641,7 @@
    "title": "Prompt Pack: Estate Agent",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": "12",
+   "price": "9",
    "image": "assets/drops/mm-pp-estate.jpg",
    "link": "https://payhip.com/b/qaBT7"
   },
@@ -585,7 +649,7 @@
    "title": "Short read: Before You Install an AI Skill",
    "channel": "ai",
    "kind": "Ebooks",
-   "price": "9",
+   "price": "5.99",
    "image": "assets/drops/mm-ebook-skill.jpg",
    "link": "https://payhip.com/b/5Q0vJ"
   },
@@ -609,7 +673,7 @@
    "title": "Short read: The Idea Was Right (dot-com)",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": "7",
+   "price": "5.99",
    "image": "assets/drops/crash-ebook-dotcom.jpg",
    "link": "https://payhip.com/b/Zk0j9"
   },
@@ -617,7 +681,7 @@
    "title": "Short read: The Corralito (Argentina 2001)",
    "channel": "crash",
    "kind": "Ebooks",
-   "price": "7",
+   "price": "5.99",
    "image": "assets/drops/crash-ebook-corralito.jpg",
    "link": "https://payhip.com/b/b3ajL"
   },
@@ -625,7 +689,7 @@
    "title": "Crash Calendar 2027 (printable)",
    "channel": "crash",
    "kind": "Prints",
-   "price": "9",
+   "price": "4.99",
    "image": "assets/drops/crash-calendar.jpg",
    "link": "https://payhip.com/b/mRNi1"
   },
@@ -694,10 +758,10 @@
    "link": "https://payhip.com/b/IZbih"
   },
   {
-   "title": "Grandad's Kitchen Activity Pack (care homes)",
+   "title": "Grandad's Kitchen Activity Pack (family edition)",
    "channel": "atb",
    "kind": "Classroom",
-   "price": "19",
+   "price": "12",
    "image": "assets/drops/atb-carehome.jpg",
    "link": "https://payhip.com/b/tYGwe"
   },
@@ -721,7 +785,7 @@
    "title": "Hidden Machinery Insulated Bottle",
    "channel": "hm",
    "kind": "Bottles",
-   "price": 34,
+   "price": "30",
    "image": "assets/drops/fw-hidden-machinery-insulated-bottle.png",
    "link": "https://shop.tezmediahq.com/products/hidden-machinery-insulated-bottle"
   },
@@ -729,7 +793,7 @@
    "title": "After The Bite 'Sip, Refill, Repeat' Bottle",
    "channel": "atb",
    "kind": "Bottles",
-   "price": 34,
+   "price": "30",
    "image": "assets/drops/fw-after-the-bite-sip-refill-repeat-bottle.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-sip-refill-repeat-bottle"
   },
@@ -737,7 +801,7 @@
    "title": "Crashwright Insulated Bottle",
    "channel": "crash",
    "kind": "Bottles",
-   "price": 34,
+   "price": "30",
    "image": "assets/drops/fw-crashwright-insulated-bottle.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-insulated-bottle"
   },
@@ -745,7 +809,7 @@
    "title": "Machine Meltdowns Insulated Bottle",
    "channel": "ai",
    "kind": "Bottles",
-   "price": 34,
+   "price": "30",
    "image": "assets/drops/fw-machine-meltdowns-insulated-bottle.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-insulated-bottle"
   },
