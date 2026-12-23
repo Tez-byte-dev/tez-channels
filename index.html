@@ -82,13 +82,18 @@ footer{background:#10202E}.legal{border-top-color:#2E4A60}
 @keyframes fall{to{transform:translateY(600px)}}
 @media (prefers-reduced-motion:reduce){.fest .snow{animation:none}}
 @media (max-width:700px){.fest .snow.b{display:none}}
+.fest .pfband,.pfband{background:#1F3A4D!important;color:#fff;padding:34px 0;position:relative;z-index:1}.pfin{display:flex;align-items:center;gap:28px}
+.pfthumbs{display:flex;flex:none}.pfthumbs img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.3)}.pfthumbs img+img{margin-left:-36px}
+.pftx{flex:1}.pftag{display:inline-block;background:#E27628;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:3px 8px;margin-bottom:8px}.pftx h2{margin:0 0 4px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}.pftx p{margin:0;color:#cfd8df}
+.pfbtn{flex:none;background:#E27628;color:#fff;border-radius:999px;padding:13px 22px;font-weight:700}.pfbtn:hover{background:#c9621a}
+@media(max-width:800px){.pfin{flex-direction:column;align-items:flex-start;gap:16px}}
 </style></head><body class="fest">
 <div class="bar">Join the <b>All-Access seat</b> for $39.99 a year: every ebook free · Holiday deal: <b>15% off merch orders over $40</b> · Worldwide shipping</div>
 <header><div class="w hd">
  <a class="logo" href="#top"><img src="assets/tezmediahq-mark.svg" alt="">TEZ Media HQ</a>
  <nav class="mn" id="mn"><a href="#shop" data-go="all">Shop all</a><a href="#shop" data-go="Apparel">Clothing</a><a href="#shop" data-go="Accessories">Mugs &amp; hats</a><a href="#shop" data-go="Prints">Prints</a><a href="#shop" data-go="Ebooks">Ebooks</a><a href="#work">Our work</a><a href="work/">Portfolio for business</a><a href="#business">For business</a><a href="#enroll">Enroll: All-Access $39.99/yr</a><a href="#channels">The channels</a></nav>
 <span class="sp"></span>
- <div class="ic"><a class="pill" href="#work">Watch</a><a class="pill k" href="#enroll">Enroll</a></div><button class="menu" id="mb" aria-expanded="false" aria-controls="mn" aria-label="Open menu"><i></i><i></i><i></i></button></div>
+ <div class="ic"><a class="pill" href="work/">Portfolio</a><a class="pill" href="#work">Watch</a><a class="pill k" href="#enroll">Enroll</a></div><button class="menu" id="mb" aria-expanded="false" aria-controls="mn" aria-label="Open menu"><i></i><i></i><i></i></button></div>
 </div></header>
 <main id="top">
 <section class="hero" id="enroll" style="padding:0"><div class="snow" aria-hidden="true"></div><div class="snow b" aria-hidden="true"></div><div class="w">
@@ -99,6 +104,12 @@ footer{background:#10202E}.legal{border-top-color:#2E4A60}
  <div class="buyrow"><a class="btn" href="#newsletter" id="enrollbtn">Enroll for $39.99 a year</a><span class="price">That's about <b>$3.33</b> a month</span></div>
  <p style="font-size:13px;color:var(--mut);margin-top:12px">Enrollment opens soon. Join the list to get your seat first. Educational content only, not medical or financial advice.</p></div>
  <div class="collage" id="collage"></div>
+</div></section>
+
+<section class="pfband" aria-label="Portfolio"><div class="w pfin">
+ <div class="pfthumbs" aria-hidden="true"><img src="https://i.ytimg.com/vi/QBoiz2yU63U/hqdefault.jpg" alt=""><img src="https://i.ytimg.com/vi/ZuPn_mwXAo4/hqdefault.jpg" alt=""><img src="https://i.ytimg.com/vi/K-CPFXWK75I/hqdefault.jpg" alt=""></div>
+ <div class="pftx"><span class="pftag">Portfolio · for business</span><h2>Need a hard topic explained in 3D?</h2><p>See the explainer videos we make for our four channels, how we make them, and what we can make for you.</p></div>
+ <a class="pfbtn" href="work/">See our portfolio →</a>
 </div></section>
 
 <section><div class="w"><div class="sh"><div><h2>Shop by category</h2></div><a href="#shop" data-go="all">Shop all</a></div><div class="cats" id="cats"></div></div></section>
