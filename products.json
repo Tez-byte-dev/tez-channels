@@ -2,36 +2,36 @@
  "updated": "2026-12-23",
  "items": [
   {
-   "title": "TEZ Media HQ Signal Cap (Black)",
+   "title": "TEZ Media Group Cap (Black)",
    "channel": "studio",
    "type": "Apparel",
    "price": "26",
-   "image": "assets/drops/fw-tez-media-hq-signal-cap-black.png",
-   "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-cap-black"
+   "image": "assets/drops/fw-tez-media-group-cap-black.png",
+   "link": "https://shop.tezmediahq.com/products/tez-media-group-cap-black"
   },
   {
-   "title": "TEZ Media HQ Signal Mug",
+   "title": "TEZ Media Group Mug",
    "channel": "studio",
    "type": "Accessories",
    "price": "16",
-   "image": "assets/drops/fw-tez-media-hq-signal-mug.png",
-   "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-mug"
+   "image": "assets/drops/fw-tez-media-group-mug.png",
+   "link": "https://shop.tezmediahq.com/products/tez-media-group-mug"
   },
   {
-   "title": "TEZ Media HQ Signal Hoodie",
+   "title": "TEZ Media Group Hoodie",
    "channel": "studio",
    "type": "Apparel",
    "price": "49",
-   "image": "assets/drops/fw-tez-media-hq-signal-hoodie-black.png",
-   "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-hoodie-black"
+   "image": "assets/drops/fw-tez-media-group-hoodie.png",
+   "link": "https://shop.tezmediahq.com/products/tez-media-group-hoodie"
   },
   {
-   "title": "TEZ Media HQ Signal Tee",
+   "title": "TEZ Media Group Tee",
    "channel": "studio",
    "type": "Apparel",
    "price": "26",
-   "image": "assets/drops/fw-tez-media-hq-signal-tee-black.png",
-   "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-tee-black"
+   "image": "assets/drops/fw-tez-media-group-tee.png",
+   "link": "https://shop.tezmediahq.com/products/tez-media-group-tee"
   }
  ],
  "coming": [
