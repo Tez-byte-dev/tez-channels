@@ -6,7 +6,7 @@
    "channel": "studio",
    "type": "Apparel",
    "price": 28,
-   "image": "https://imgproxy.fourthwall.dev/csLz-RL_BiUL9THXhozs5NZ9K1mmWIVZs2gmy7TDRKQ/w:720/sm:1/enc/Za5y_yIcwliqo8_N/E2yEKjpSbZaaWdRa/6ePk7xh9cMqf5XpJ/Taxp9rmpncfNSAd1/HAUsWasAEE4N1DwN/YJImreVAixXfOET3/5JJDKi6AD_dSZdI-/zimEQdiO-nJjMAaS/acKQfN0YIRzITfZK/9YBPGodGWO4PmLsL/DgTV33fjqJHtdnK9/ow5wz91sW1hCaMtQ/ZipcbBjxfm38Fk9a/AXlPkyMGEfYnc6Al/Y9cIQQFNsb0.jpg",
+   "image": "assets/drops/fw-tez-media-hq-signal-cap-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-cap-black"
   },
   {
@@ -14,7 +14,7 @@
    "channel": "studio",
    "type": "Accessories",
    "price": 18,
-   "image": "https://imgproxy.fourthwall.dev/XwFjaaWkCrGOPnTN1vtAch0UrdRza38_SmaYA2DaJ6Q/w:720/sm:1/enc/swPcsGYlQam522-V/5NAObHILrtxwwz-K/rpLo12NoJKHr2h3e/1WWuwHr3me6_X8IF/kfIt-CCzACqWd4Fg/-XOM6NJuVLkjrU0m/9OYr1HPnlauNj4bm/2Pkwzg19Gthx5fwD/igrny5MRVrOD6Ltv/bjcLPAFjWX_JEglj/NH0vxVa7w5tvArdX/Rs8d9r3fdCc9qZ2O/ys-oqPAM1uOTJQnF/f-8YgVp5Y79F_iX9/_YUoEu8wE7s.jpg",
+   "image": "assets/drops/fw-tez-media-hq-signal-mug.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-mug"
   },
   {
@@ -22,7 +22,7 @@
    "channel": "studio",
    "type": "Apparel",
    "price": 52,
-   "image": "https://imgproxy.fourthwall.dev/NKyVwcdAPj5MGdr84VNzwbWYF-nrkzbemvHfd83CNcw/w:720/sm:1/enc/u-quarn0nrw7-Clo/lYMOJ6OB0s8m5FCE/cLAQ1syyj30MhkHK/fr9EGmBQRutMRA8T/7uDWe9rnOc9MwDcm/FBDKdPv0SiqUIQYM/RCduaTc6amug9MhP/MuzHIB21pGWKIYYR/aRKY5uUg_LZlerHy/792PPhGOaDN4x5kL/7qnjwiv2mUTJF-rn/lrgue1K-QfMm1_Rt/zmTJuvBoGaPLDrI4/3jCRX3TyyJ4EyV07/ibkkEE0Xxfg.jpg",
+   "image": "assets/drops/fw-tez-media-hq-signal-hoodie-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-hoodie-black"
   },
   {
@@ -30,7 +30,7 @@
    "channel": "studio",
    "type": "Apparel",
    "price": 28,
-   "image": "https://imgproxy.fourthwall.dev/1IJBX9l6-id6jj37KBBvKlcTP1xT3CllNHWmkYKUk7E/w:720/sm:1/enc/62vN4yTR7cvJqFS1/80Ok7dqXKFrtmbQN/b-ZtAAfUN3GMje4B/Km_CD2FCqbICZRoU/tY-esozHF6Qyn7A3/JeH0j2qzyue06TVn/sBo5ieqJt3iGEQrQ/kymcXA-KYnzAJE4Q/KEz6wI4oNdKZkJeK/pS57hrAIjpC8C2OC/G-rGNT_aeo0fiR5x/th1U7aT9ZIfeYHeA/7IgecOjvf0Nw-Y3Z/oE1015xc5BLRbZ-6/OiEjVOR6no0.jpg",
+   "image": "assets/drops/fw-tez-media-hq-signal-tee-black.png",
    "link": "https://shop.tezmediahq.com/products/tez-media-hq-signal-tee-black"
   }
  ],
@@ -77,7 +77,7 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/mm-tee-1.jpg",
+   "image": "assets/drops/fw-machine-meltdowns-talk-to-a-human-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-talk-to-a-human-tee"
   },
   {
@@ -92,7 +92,7 @@
    "channel": "crash",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/crash-pt-tee-1.jpg",
+   "image": "assets/drops/fw-crashwright-black-tuesday-halftone-tee.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-black-tuesday-halftone-tee"
   },
   {
@@ -100,7 +100,7 @@
    "channel": "crash",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/crash-tee.jpg",
+   "image": "assets/drops/fw-crashwright-seal-tee.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-seal-tee"
   },
   {
@@ -108,7 +108,7 @@
    "channel": "atb",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/atb-pt-tee-1.jpg",
+   "image": "assets/drops/fw-after-the-bite-grandads-kitchen-vintage-tee.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-grandads-kitchen-vintage-tee"
   },
   {
@@ -123,7 +123,7 @@
    "channel": "ai",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/mm-hoodie-1.jpg",
+   "image": "assets/drops/fw-machine-meltdowns-back-logo-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-back-logo-hoodie"
   },
   {
@@ -138,7 +138,7 @@
    "channel": "crash",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/crash-pt-hoodie-1.jpg",
+   "image": "assets/drops/fw-crashwright-halftone-seal-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-halftone-seal-hoodie"
   },
   {
@@ -153,7 +153,7 @@
    "channel": "atb",
    "kind": "Hoodies",
    "price": 52,
-   "image": "assets/drops/atb-pt-hoodie-1.jpg",
+   "image": "assets/drops/fw-after-the-bite-halftone-grandad-hoodie.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-halftone-grandad-hoodie"
   },
   {
@@ -182,7 +182,7 @@
    "channel": "crash",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/crash-pt-mug-2.jpg",
+   "image": "assets/drops/fw-crashwright-1929-ticker-board-mug.png",
    "link": "https://shop.tezmediahq.com/products/crashwright-1929-ticker-board-mug"
   },
   {
@@ -253,7 +253,7 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/mm-tee-2.jpg",
+   "image": "assets/drops/fw-machine-meltdowns-minimal-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-minimal-tee"
   },
   {
@@ -268,7 +268,8 @@
    "channel": "crash",
    "kind": "Tees",
    "price": 28,
-   "image": "assets/drops/crash-pt-tee-2.jpg"
+   "image": "assets/drops/fw-crashwright-minimal-seal-tee.png",
+   "link": "https://shop.tezmediahq.com/products/crashwright-minimal-seal-tee"
   },
   {
    "title": "X-ray Reactor Mug",
@@ -296,7 +297,7 @@
    "channel": "ai",
    "kind": "Tees",
    "price": 32,
-   "image": "assets/drops/mm-tee-3.jpg",
+   "image": "assets/drops/fw-machine-meltdowns-human-stripes-tee.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-human-stripes-tee"
   },
   {
@@ -409,7 +410,7 @@
    "channel": "ai",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/mm-mug-3.jpg",
+   "image": "assets/drops/fw-machine-meltdowns-red-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/machine-meltdowns-red-two-tone-mug"
   },
   {
@@ -424,7 +425,7 @@
    "channel": "atb",
    "kind": "Mugs",
    "price": 18,
-   "image": "assets/drops/atb-pt-mug-3.jpg",
+   "image": "assets/drops/fw-after-the-bite-navy-two-tone-mug.png",
    "link": "https://shop.tezmediahq.com/products/after-the-bite-navy-two-tone-mug"
   },
   {
