@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-23T10:45:37.000Z",
+ "updated": "2026-12-24T01:45:26.000Z",
  "channels": {
   "hm": [
+   {
+    "id": "JRJwjZe4gB4",
+    "title": "Your Fridge Is Leaking. Einstein Had a Plan",
+    "link": "https://www.youtube.com/shorts/JRJwjZe4gB4",
+    "published": "2026-12-24T01:30:37.000Z"
+   },
    {
     "id": "rY-IGnypPPc",
     "title": "Your Phone Falls Down a Plane Seat. Don't Move",
@@ -31,12 +37,6 @@
     "title": "A Wall Thinner Than Paper Stops Your Phone Catching Fire",
     "link": "https://www.youtube.com/watch?v=dLdWGn-YoEk",
     "published": "2026-12-18T17:25:39.000Z"
-   },
-   {
-    "id": "PkNnm7Hfh2M",
-    "title": "The Tiny Can in Your Steering Wheel That Became a Grenade",
-    "link": "https://www.youtube.com/watch?v=PkNnm7Hfh2M",
-    "published": "2026-12-18T14:45:30.000Z"
    }
   ],
   "atb": [
@@ -79,6 +79,12 @@
   ],
   "crash": [
    {
+    "id": "xtRkjqLlaT8",
+    "title": "They Swapped Their Gold for This Fake Country's Money",
+    "link": "https://www.youtube.com/shorts/xtRkjqLlaT8",
+    "published": "2026-12-24T01:15:06.000Z"
+   },
+   {
     "id": "_lnAdw7jQhc",
     "title": "The One Sum That Exposed Charles Ponzi",
     "link": "https://www.youtube.com/shorts/_lnAdw7jQhc",
@@ -110,6 +116,12 @@
    }
   ],
   "ai": [
+   {
+    "id": "O7ayV9h6V7Y",
+    "title": "You Open ChatGPT, and Your AI Is Gone",
+    "link": "https://www.youtube.com/shorts/O7ayV9h6V7Y",
+    "published": "2026-12-24T01:45:26.000Z"
+   },
    {
     "id": "-9zpFPpwGSA",
     "title": "Screenshot the Chatbot: It Won One Man $812",
