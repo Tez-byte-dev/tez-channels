@@ -87,12 +87,23 @@ footer{background:#10202E}.legal{border-top-color:#2E4A60}
 .pftx{flex:1}.pftag{display:inline-block;background:#E27628;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:3px 8px;margin-bottom:8px}.pftx h2{margin:0 0 4px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}.pftx p{margin:0;color:#cfd8df}
 .pfbtn{flex:none;background:#E27628;color:#fff;border-radius:999px;padding:13px 22px;font-weight:700}.pfbtn:hover{background:#c9621a}
 @media(max-width:800px){.pfin{flex-direction:column;align-items:flex-start;gap:16px}}
+/* search box in the header (25 Dec 2026) */
+#sbox{position:relative;flex:1 1 300px;max-width:460px;margin:0 6px}#sbox .sf{display:flex;align-items:center;gap:8px;height:44px;background:#fff;border:2px solid var(--navy);border-radius:999px;padding:0 6px 0 14px}#sbox .sf:focus-within{box-shadow:0 0 0 3px #F5C542}
+#sq{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;color:var(--ink);height:100%;-webkit-appearance:none;appearance:none}#sq::placeholder{color:#5f6368;opacity:1}#sq::-webkit-search-cancel-button{display:none}
+#sx{border:0;background:none;width:32px;height:36px;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}#sx[hidden]{display:none}
+#sres{position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:40;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(20,40,58,.25);max-height:min(70vh,520px);overflow-y:auto;padding:6px}#sres[hidden]{display:none}
+#sres a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:10px;min-height:60px}#sres a:hover,#sres a[aria-selected=true]{background:#FCEFC7}#sres img{width:52px;height:52px;object-fit:cover;border-radius:8px;background:#f3f2ee;flex:none}
+#sres .st{flex:1}#sres b{display:block;font-weight:600;line-height:1.25;font-size:15px}#sres small{color:var(--mut);font-size:13px}#sres i{font-style:normal;font-weight:700;flex:none}#sres p{margin:0;padding:12px;color:var(--mut);font-size:14px}
+.hd nav.mn{z-index:50}
+@media(max-width:900px){header .hd{flex-wrap:wrap;height:auto;gap:8px 10px;padding-top:8px;padding-bottom:10px}.hd .sp{display:none}.hd .logo{flex:1 1 0;white-space:nowrap}#sbox{order:9;flex:1 0 100%;max-width:none;margin:0}.hd nav.mn{top:60px}html{scroll-padding-top:130px}}
+@media(max-width:380px){.hd .logo{font-size:17px}}
 </style></head><body class="fest"><script src="assets/intro/intro.js?v=1"></script>
 <div class="bar">Join the <b>All-Access seat</b> for $39.99 a year: every ebook free · Holiday deal: <b>15% off merch orders over $40</b> · Worldwide shipping</div>
 <header><div class="w hd">
  <a class="logo" href="#top"><img src="assets/tmg-mark-tile.svg" alt="">TEZ Media Group</a>
  <nav class="mn" id="mn"><a href="#shop" data-go="all">Shop all</a><a href="#shop" data-go="Apparel">Clothing</a><a href="#shop" data-go="Accessories">Mugs &amp; hats</a><a href="#shop" data-go="Prints">Prints</a><a href="#shop" data-go="Ebooks">Ebooks</a><a href="#work">Our work</a><a href="work/">Portfolio for business</a><a href="#business">For business</a><a href="https://payhip.com/b/ByzaL" rel="noopener">Enroll: All-Access $39.99/yr</a><a href="#channels">The channels</a></nav>
 <span class="sp"></span>
+ <form id="sbox" role="search"><div class="sf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F3A4D" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="sq" type="search" placeholder="Search guides, mugs, hoodies" aria-label="Search products" autocomplete="off" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="sres"><button type="button" id="sx" aria-label="Clear search" hidden>×</button></div><div id="sres" role="listbox" aria-label="Matching products" hidden></div></form>
  <div class="ic"><a class="pill" href="work/">Portfolio</a><a class="pill" href="#work">Watch</a><a class="pill k" href="https://payhip.com/b/ByzaL" rel="noopener">Enroll</a></div><button class="menu" id="mb" aria-expanded="false" aria-controls="mn" aria-label="Open menu"><i></i><i></i><i></i></button></div>
 </div></header>
 <main id="top">
@@ -150,5 +161,5 @@ footer{background:#10202E}.legal{border-top-color:#2E4A60}
  <div><b>Channels</b><a href="https://www.youtube.com/@HiddenMachinery3D" rel="noopener">Hidden Machinery</a><a href="https://www.youtube.com/@AfterTheBiteTV" rel="noopener">After The Bite</a><a href="https://www.youtube.com/channel/UCf2dSAZsUjRLJn9uqyGRXmA" rel="noopener">Crashwright</a><a href="https://www.youtube.com/channel/UCY3WWnKsdK17WzRKSq7UhTg" rel="noopener">Machine Meltdowns</a></div>
  <div><b>Help</b><a href="https://shop.tezmediahq.com" rel="noopener">Orders and shipping</a><a href="work/">Portfolio</a><a href="#business">For business</a><a data-discord href="#" hidden>Discord</a></div>
 </div><p class="legal">© 2026 TEZ Media Group. Checkout, payments and delivery by Fourthwall. Educational content only: not medical or financial advice. We use AI tools in production and label them.</p></div></footer>
-<script src="config.js?v=20261223"></script><script src="site.js?v=20261223"></script><script src="shop.js?v=20261223b"></script><script src="festive.js?v=20261223b"></script>
+<script src="config.js?v=20261223"></script><script src="site.js?v=20261223"></script><script src="shop.js?v=20261223b"></script><script src="search.js?v=20261225"></script><script src="festive.js?v=20261223b"></script>
 </body></html>
