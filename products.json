@@ -78,6 +78,22 @@
  ],
  "drops": [
   {
+   "title": "The Cancel Kit: find, cancel and prove it",
+   "channel": "crash",
+   "kind": "Prints",
+   "price": "4.99",
+   "image": "assets/drops/crash-cancel-kit.jpg",
+   "link": "https://payhip.com/b/ryDRk"
+  },
+  {
+   "title": "Free page: The Free Trial Tracker",
+   "channel": "crash",
+   "kind": "Prints",
+   "price": "0",
+   "image": "assets/drops/crash-free-trial-tracker.jpg",
+   "link": "https://payhip.com/b/Ofp9q"
+  },
+  {
    "title": "Free story: The Light That Said Closed",
    "channel": "hm",
    "kind": "Ebooks",

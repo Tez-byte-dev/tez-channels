@@ -2,7 +2,7 @@
 (function(){
 var CH={hm:'Hidden Machinery',atb:'After The Bite',crash:'Crashwright',ai:'Machine Meltdowns',studio:'TEZ Media Group'};
 // words people may type that are not in the product name (by the end of its link)
-var EXTRA={'4Hhju':'parcel delivery text message sms fraud phishing scammer usps bank card money guide'};
+var EXTRA={'4Hhju':'parcel delivery text message sms fraud phishing scammer usps bank card money guide','ryDRk':'subscription subscriptions cancelling unsubscribe refund membership amazon prime netflix app bills printable money template letter','Ofp9q':'subscription subscriptions cancelling reminder app bills printable money'};
 var SAME={shirt:'tee',shirts:'tee',tshirt:'tee',tshirts:'tee',clothes:'apparel',clothing:'apparel',hat:'cap',hats:'cap',beanie:'cap',cup:'mug',cups:'mug',book:'ebook',books:'ebook',guide:'ebook',guides:'ebook',read:'ebook',reads:'ebook',poster:'print',posters:'print',jumper:'hoodie',sweater:'hoodie',membership:'seat',enroll:'seat',enrol:'seat',join:'seat',scams:'scam',robot:'meltdowns'};
 var STOP={the:1,a:1,an:1,and:1,of:1,for:1,to:1,my:1,your:1,you:1,i:1,want:1,on:1,in:1,with:1,about:1};
 var box=document.getElementById('sbox'),inp=document.getElementById('sq'),out=document.getElementById('sres'),L=[],cur=-1,hits=[];
